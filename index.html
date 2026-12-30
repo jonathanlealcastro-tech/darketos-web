@@ -1,0 +1,1148 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DARKETOS DESIGNS - Catálogo Y2K / Alternativo & Calendarios</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts: VT323 (Pixel Y2K) & Space Grotesk -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=VT323&display=swap" rel="stylesheet">
+
+    <!-- Tailwind Custom Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        darkbg: '#060609',
+                        darkcard: '#111118',
+                        darkcardborder: '#261b3e',
+                        purpley2k: '#8b5cf6',
+                        purpleglow: '#a855f7',
+                        purpleneon: '#c084fc',
+                        darkaccent: '#18122B'
+                    },
+                    fontFamily: {
+                        pixel: ['VT323', 'monospace'],
+                        sans: ['Space Grotesk', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom Aesthetics & Image Anti-Theft Protection Styling -->
+    <style>
+        .no-select {
+            -webkit-touch-callout: none;
+            -webkit-user-select: none;
+            -khtml-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+            user-select: none;
+        }
+        .glow-purple { box-shadow: 0 0 20px rgba(139, 92, 246, 0.35); }
+        .glow-purple-lg { box-shadow: 0 0 35px rgba(168, 85, 247, 0.5); }
+        .glow-card:hover {
+            box-shadow: 0 0 25px rgba(168, 85, 247, 0.4);
+            border-color: rgba(168, 85, 247, 0.8);
+        }
+        .bg-y2k-grid {
+            background-size: 30px 30px;
+            background-image: 
+                linear-gradient(to right, rgba(139, 92, 246, 0.05) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(139, 92, 246, 0.05) 1px, transparent 1px);
+        }
+        @keyframes fadeSlide {
+            from { opacity: 0.35; transform: scale(0.98); }
+            to { opacity: 1; transform: scale(1); }
+        }
+        .animate-slide { animation: fadeSlide 0.35s ease-out forwards; }
+        ::-webkit-scrollbar { width: 8px; height: 6px; }
+        ::-webkit-scrollbar-track { background: #060609; }
+        ::-webkit-scrollbar-thumb { background: #8b5cf6; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #a855f7; }
+    </style>
+</head>
+<body class="bg-darkbg text-gray-200 font-sans no-select antialiased bg-y2k-grid min-h-screen flex flex-col justify-between" oncontextmenu="return false;">
+
+    <!-- 1. HEADER & NAVIGATION BAR -->
+    <header class="fixed top-0 w-full z-50 bg-darkbg/90 backdrop-blur-md border-b border-purpley2k/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 min-h-20 py-2 flex items-center justify-between gap-4">
+            <a href="#inicio" class="flex items-center gap-2.5 group shrink-0">
+                <div class="relative w-10 h-10 rounded-full p-0.5 bg-gradient-to-r from-purpley2k to-purpleneon glow-purple">
+                    <img src="logo.png" alt="Darketos Logo" class="w-full h-full rounded-full object-cover pointer-events-none" draggable="false" onerror="this.onerror=null; this.src='https://placehold.co/150x150/111118/a855f7?text=DARKETOS';">
+                    <div class="absolute inset-0 rounded-full z-10 bg-transparent"></div>
+                </div>
+                <span class="font-pixel text-2xl xl:text-3xl tracking-widest text-white group-hover:text-purpleneon transition-colors whitespace-nowrap">DARKETOS</span>
+            </a>
+
+            <nav class="hidden lg:flex items-center flex-wrap justify-center gap-x-3 xl:gap-x-5 gap-y-1 font-pixel text-base xl:text-lg tracking-wider">
+                <a href="#inicio" class="hover:text-purpleneon transition-colors whitespace-nowrap shrink-0">INICIO</a>
+                <a href="#precios" class="hover:text-purpleneon transition-colors whitespace-nowrap shrink-0">PRECIOS</a>
+                <a href="#artistas" class="hover:text-purpleneon transition-colors whitespace-nowrap shrink-0">CALENDARIOS</a>
+                <a href="#calendario-12" class="hover:text-purpleneon transition-colors whitespace-nowrap shrink-0">6 PÁGINAS</a>
+                <a href="#calcas" class="hover:text-purpleneon transition-colors whitespace-nowrap shrink-0">CALCAS</a>
+                <a href="#posters" class="hover:text-purpleneon transition-colors whitespace-nowrap shrink-0">PÓSTERS</a>
+                <a href="#libretas" class="hover:text-purpleneon transition-colors whitespace-nowrap shrink-0">LIBRETAS</a>
+                <a href="#productos" class="hover:text-purpleneon transition-colors whitespace-nowrap shrink-0">PRODUCTOS</a>
+                <a href="#clientes" class="hover:text-purpleneon transition-colors whitespace-nowrap shrink-0">CLIENTES</a>
+                <a href="#contacto" class="hover:text-purpleneon transition-colors whitespace-nowrap shrink-0">CONTACTO</a>
+            </nav>
+
+            <div class="flex items-center gap-2 shrink-0">
+                <a href="https://wa.me/573106259122?text=Hola%20Darketos!%20Quiero%20mas%20informacion%20de%20sus%20productos" target="_blank" class="bg-purpley2k hover:bg-purpleglow text-white px-3.5 xl:px-5 py-2 font-pixel text-lg xl:text-xl tracking-wider transition-all duration-300 flex items-center gap-2 rounded-sm glow-purple hover:scale-105 active:scale-95 whitespace-nowrap">
+                    <i class="fa-brands fa-whatsapp text-xl xl:text-2xl"></i> <span>PEDIR AHORA</span>
+                </a>
+                <button type="button" onclick="toggleMobileMenu()" aria-label="Abrir menú" class="lg:hidden text-gray-200 hover:text-purpleneon border border-purpley2k/40 px-3 py-2 rounded-sm">
+                    <i class="fa-solid fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Menú móvil -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-darkcard/95 border-t border-purpley2k/30 px-4 py-4">
+            <div class="grid grid-cols-2 sm:grid-cols-3 gap-2 font-pixel text-xl tracking-wider text-center">
+                <a href="#inicio" onclick="closeMobileMenu()" class="py-1.5 hover:text-purpleneon">INICIO</a>
+                <a href="#precios" onclick="closeMobileMenu()" class="py-1.5 hover:text-purpleneon">PRECIOS</a>
+                <a href="#artistas" onclick="closeMobileMenu()" class="py-1.5 hover:text-purpleneon">CALENDARIOS</a>
+                <a href="#calendario-12" onclick="closeMobileMenu()" class="py-1.5 hover:text-purpleneon">6 PÁGINAS</a>
+                <a href="#calcas" onclick="closeMobileMenu()" class="py-1.5 hover:text-purpleneon">CALCAS</a>
+                <a href="#posters" onclick="closeMobileMenu()" class="py-1.5 hover:text-purpleneon">PÓSTERS</a>
+                <a href="#libretas" onclick="closeMobileMenu()" class="py-1.5 hover:text-purpleneon">LIBRETAS</a>
+                <a href="#productos" onclick="closeMobileMenu()" class="py-1.5 hover:text-purpleneon">PRODUCTOS</a>
+                <a href="#clientes" onclick="closeMobileMenu()" class="py-1.5 hover:text-purpleneon">CLIENTES</a>
+                <a href="#contacto" onclick="closeMobileMenu()" class="py-1.5 hover:text-purpleneon col-span-2 sm:col-span-1">CONTACTO</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. HERO SECTION -->
+    <section id="inicio" class="pt-32 pb-16 md:pt-40 md:pb-24 px-4 max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-12">
+        <div class="flex-1 text-center md:text-left">
+            <div class="inline-flex items-center gap-2 bg-purpley2k/10 border border-purpley2k/40 px-4 py-1.5 mb-6 rounded-full">
+                <span class="animate-pulse w-2.5 h-2.5 rounded-full bg-purpleneon"></span>
+                <span class="font-pixel text-lg sm:text-xl text-purpleneon tracking-widest">DISEÑO Y2K / ALTERNATIVO & MERCANCÍA</span>
+            </div>
+            
+            <h1 class="font-pixel text-6xl sm:text-7xl lg:text-8xl tracking-wider text-white mb-6 leading-none">
+                DARKETOS <br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-purpley2k via-purpleglow to-purpleneon">DESIGNS</span>
+            </h1>
+            
+            <p class="text-gray-300 text-base sm:text-lg max-w-2xl mb-8 leading-relaxed font-sans">
+                Arte gráfico alternativo, calendarios de colección con tus bandas favoritas, calcas troqueladas Y2K, libretas personalizadas en tapa dura, tarjetas de presentación y pósters de alta resolución.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row items-center justify-center md:justify-start gap-4">
+                <a href="#precios" class="w-full sm:w-auto bg-purpley2k hover:bg-purpleglow text-white font-pixel text-2xl px-8 py-3 tracking-widest text-center transition-all glow-purple hover:scale-105">
+                    VER LISTA DE PRECIOS
+                </a>
+                <a href="#artistas" class="w-full sm:w-auto border border-purpley2k/50 hover:border-purpleneon bg-darkcard/80 text-gray-200 hover:text-white font-pixel text-2xl px-8 py-3 tracking-widest text-center transition-all hover:scale-105">
+                    VER CALENDARIOS
+                </a>
+            </div>
+        </div>
+
+        <div class="flex-1 flex justify-center relative">
+            <div class="relative w-64 h-64 sm:w-80 sm:h-80 lg:w-96 lg:h-96 rounded-full p-2 bg-gradient-to-b from-purpley2k via-purpleglow to-transparent glow-purple-lg">
+                <img src="logo.png" alt="Darketos Main Logo" class="w-full h-full rounded-full object-cover border-4 border-darkbg pointer-events-none" draggable="false" onerror="this.onerror=null; this.src='https://placehold.co/400x400/111118/8b5cf6?text=DARKETOS+LOGO';">
+                <div class="absolute inset-0 rounded-full z-10 bg-transparent"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. CATÁLOGO PRINCIPAL & LISTA DE PRECIOS (4 COLUMNAS) -->
+    <section id="precios" class="py-20 bg-darkcard/80 border-y border-purpley2k/30 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-pixel text-5xl sm:text-6xl text-white tracking-widest mb-2">LISTA DE PRECIOS</h2>
+                <p class="text-purpleneon font-pixel text-2xl sm:text-3xl tracking-wider">CATÁLOGO PRINCIPAL Y2K / ALTERNATIVO</p>
+                <div class="w-24 h-1 bg-gradient-to-r from-transparent via-purpley2k to-transparent mx-auto mt-4"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- TARJETA 1 -->
+                <div class="bg-darkbg border border-purpley2k/40 p-6 flex flex-col justify-between relative glow-card transition-all duration-300 rounded-sm">
+                    <div>
+                        <div class="absolute -top-3 right-4 bg-purpley2k text-white font-pixel text-sm px-3 py-0.5 tracking-wider font-bold rounded-sm shadow-md">¡MÁS VENDIDO!</div>
+                        <div class="text-purpleneon text-4xl mb-4 mt-2"><i class="fa-solid fa-calendar-days"></i></div>
+                        <h3 class="font-pixel text-3xl text-white mb-4 leading-tight uppercase">CALENDARIOS DE COLECCIÓN</h3>
+                        <div class="space-y-4 text-sm text-gray-300 mb-6">
+                            <div class="border-b border-purpley2k/20 pb-3">
+                                <p class="text-purpleneon font-bold text-base mb-1">▸ 6 Páginas + Portada (13 Pósters):</p>
+                                <p class="text-white font-pixel text-3xl tracking-wide">$28.000 COP</p>
+                            </div>
+                            <div class="bg-purpley2k/15 border border-purpley2k/30 p-2.5 rounded text-xs text-purpleneon font-semibold">
+                                <i class="fa-solid fa-star text-amber-400 mr-1"></i> ¡Cada póster a $1.760! <br>(Te ahorras más del 45%)
+                            </div>
+                            <div class="pt-1">
+                                <p class="text-purpleneon font-bold text-base mb-1">▸ 1 Página (A3 con almanaque):</p>
+                                <p class="text-white font-pixel text-3xl tracking-wide">$10.000 COP</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="https://wa.me/573106259122?text=Hola!%20Quiero%20pedir%20un%20Calendario%20de%20Coleccion" target="_blank" class="w-full bg-purpley2k/20 hover:bg-purpley2k text-white font-pixel text-2xl py-2.5 text-center transition-all border border-purpley2k/50 hover:scale-105">COTIZAR</a>
+                </div>
+
+                <!-- TARJETA 2 -->
+                <div class="bg-darkbg border border-purpley2k/40 p-6 flex flex-col justify-between glow-card transition-all duration-300 rounded-sm">
+                    <div>
+                        <div class="text-purpleneon text-4xl mb-4 mt-2"><i class="fa-solid fa-address-card"></i></div>
+                        <h3 class="font-pixel text-3xl text-white mb-4 leading-tight uppercase">TARJETAS DE PRESENTACIÓN</h3>
+                        <div class="space-y-4 text-sm text-gray-300 mb-6">
+                            <div class="border-b border-purpley2k/20 pb-3">
+                                <p class="text-purpleneon font-bold text-base mb-1">▸ Paquete x250 Unidades:</p>
+                                <p class="text-white font-pixel text-3xl tracking-wide">$87.000 COP</p>
+                            </div>
+                            <ul class="space-y-2 text-xs text-gray-300">
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-purpleneon"></i> Impresión full color a 2 caras.</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-purpleneon"></i> Corte y acabado profesional.</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-purpleneon"></i> Diseño personalizado desde cero.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <a href="https://wa.me/573106259122?text=Hola!%20Quiero%20cotizar%20Tarjetas%20de%20Presentacion" target="_blank" class="w-full bg-purpley2k/20 hover:bg-purpley2k text-white font-pixel text-2xl py-2.5 text-center transition-all border border-purpley2k/50 hover:scale-105">COTIZAR</a>
+                </div>
+
+                <!-- TARJETA 3 -->
+                <div class="bg-darkbg border border-purpley2k/40 p-6 flex flex-col justify-between glow-card transition-all duration-300 rounded-sm">
+                    <div>
+                        <div class="text-purpleneon text-4xl mb-4 mt-2"><i class="fa-solid fa-book-open"></i></div>
+                        <h3 class="font-pixel text-3xl text-white mb-2 leading-tight uppercase">LIBRETAS PERSONALIZADAS</h3>
+                        <p class="text-xs text-gray-400 mb-4">Tapa dura + anillado + hojas cuadriculadas. Incluye diseño de portada y contraportada.</p>
+                        <div class="space-y-2.5 text-sm mb-4">
+                            <div class="flex justify-between items-center border-b border-purpley2k/20 pb-1.5"><span class="text-gray-300">Pequeña (17.5x12.5)</span><span class="text-white font-pixel text-2xl">$20.000</span></div>
+                            <div class="flex justify-between items-center border-b border-purpley2k/20 pb-1.5"><span class="text-gray-300">Mediana (A5)</span><span class="text-white font-pixel text-2xl">$28.000</span></div>
+                            <div class="flex justify-between items-center border-b border-purpley2k/20 pb-1.5"><span class="text-gray-300">Grande (Carta)</span><span class="text-white font-pixel text-2xl">$34.000</span></div>
+                        </div>
+                        <p class="text-xs text-purpleneon font-bold mb-6 flex items-center gap-1"><i class="fa-solid fa-plus-circle"></i> Hoja de stickers opcional: $5.000 COP</p>
+                    </div>
+                    <a href="https://wa.me/573106259122?text=Hola!%20Quiero%20cotizar%20una%20Libreta%20Personalizada" target="_blank" class="w-full bg-purpley2k/20 hover:bg-purpley2k text-white font-pixel text-2xl py-2.5 text-center transition-all border border-purpley2k/50 hover:scale-105">COTIZAR</a>
+                </div>
+
+                <!-- TARJETA 4 -->
+                <div class="bg-darkbg border border-purpley2k/40 p-6 flex flex-col justify-between glow-card transition-all duration-300 rounded-sm">
+                    <div>
+                        <div class="text-purpleneon text-4xl mb-4 mt-2"><i class="fa-solid fa-image"></i></div>
+                        <h3 class="font-pixel text-3xl text-white mb-4 leading-tight uppercase">PÓSTERS Y DECORACIÓN</h3>
+                        <div class="space-y-4 text-sm text-gray-300 mb-6">
+                            <div class="border-b border-purpley2k/20 pb-3">
+                                <p class="text-purpleneon font-bold text-base mb-1">▸ Individual (33 x 48 cm):</p>
+                                <p class="text-white font-pixel text-3xl tracking-wide">$9.000 COP</p>
+                            </div>
+                            <div class="pt-1">
+                                <p class="text-purpleneon font-bold text-base mb-1">▸ Con Retablo:</p>
+                                <p class="text-white font-pixel text-3xl tracking-wide">$14.000 COP</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="https://wa.me/573106259122?text=Hola!%20Quiero%20cotizar%20Posters%20o%20Retablos" target="_blank" class="w-full bg-purpley2k/20 hover:bg-purpley2k text-white font-pixel text-2xl py-2.5 text-center transition-all border border-purpley2k/50 hover:scale-105">COTIZAR</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. GALERÍA DE CALENDARIOS POR ARTISTA / BANDA (14 ARTISTAS) -->
+    <section id="artistas" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+            <h2 class="font-pixel text-5xl sm:text-6xl text-white tracking-widest mb-2">GALERÍA DE CALENDARIOS (1 PÁGINA)</h2>
+            <p class="text-gray-400 text-lg">Haz clic en tu artista o banda favorita para encargar tu calendario A3 ($10.000 COP) por WhatsApp.</p>
+            <div class="w-24 h-1 bg-gradient-to-r from-transparent via-purpley2k to-transparent mx-auto mt-4"></div>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4 sm:gap-6">
+            <div class="bg-darkcard border border-purpley2k/30 p-2.5 flex flex-col justify-between hover:border-purpleneon transition-all duration-300 group rounded-sm">
+                <div class="relative aspect-[3/4] bg-black/60 overflow-hidden mb-3 rounded-sm">
+                    <img src="eminem.jpg" alt="Eminem Calendario" class="w-full h-full object-cover pointer-events-none group-hover:scale-105 transition-transform duration-500" draggable="false" onerror="this.onerror=null; this.src='https://placehold.co/300x400/111118/a855f7?text=EMINEM';">
+                    <div class="absolute inset-0 bg-transparent z-10"></div>
+                    <div class="absolute top-2 left-2 z-20 bg-darkbg/80 border border-purpley2k/40 px-2 py-0.5 text-xs text-purpleneon font-pixel"><i class="fa-solid fa-compact-disc"></i></div>
+                </div>
+                <div class="text-center p-1"><h3 class="font-pixel text-2xl text-white tracking-wide">Eminem</h3><a href="https://wa.me/573106259122?text=Hola!%20Quiero%20el%20calendario%20de%20Eminem" target="_blank" class="mt-2 w-full bg-purpley2k/20 hover:bg-purpley2k text-white font-pixel text-lg py-1 block transition-colors border border-purpley2k/40">PEDIR ESTE</a></div>
+            </div>
+            <div class="bg-darkcard border border-purpley2k/30 p-2.5 flex flex-col justify-between hover:border-purpleneon transition-all duration-300 group rounded-sm">
+                <div class="relative aspect-[3/4] bg-black/60 overflow-hidden mb-3 rounded-sm">
+                    <img src="juice_wrld.jpg" alt="Juice WRLD Calendario" class="w-full h-full object-cover pointer-events-none group-hover:scale-105 transition-transform duration-500" draggable="false" onerror="this.onerror=null; this.src='https://placehold.co/300x400/111118/a855f7?text=JUICE+WRLD';">
+                    <div class="absolute inset-0 bg-transparent z-10"></div>
+                    <div class="absolute top-2 left-2 z-20 bg-darkbg/80 border border-purpley2k/40 px-2 py-0.5 text-xs text-purpleneon font-pixel"><i class="fa-solid fa-compact-disc"></i></div>
+                </div>
+                <div class="text-center p-1"><h3 class="font-pixel text-2xl text-white tracking-wide">Juice WRLD</h3><a href="https://wa.me/573106259122?text=Hola!%20Quiero%20el%20calendario%20de%20Juice%20WRLD" target="_blank" class="mt-2 w-full bg-purpley2k/20 hover:bg-purpley2k text-white font-pixel text-lg py-1 block transition-colors border border-purpley2k/40">PEDIR ESTE</a></div>
+            </div>
+            <div class="bg-darkcard border border-purpley2k/30 p-2.5 flex flex-col justify-between hover:border-purpleneon transition-all duration-300 group rounded-sm">
+                <div class="relative aspect-[3/4] bg-black/60 overflow-hidden mb-3 rounded-sm">
+                    <img src="megadeth.jpg" alt="Megadeth Calendario" class="w-full h-full object-cover pointer-events-none group-hover:scale-105 transition-transform duration-500" draggable="false" onerror="this.onerror=null; this.src='https://placehold.co/300x400/111118/a855f7?text=MEGADETH';">
+                    <div class="absolute inset-0 bg-transparent z-10"></div>
+                    <div class="absolute top-2 left-2 z-20 bg-darkbg/80 border border-purpley2k/40 px-2 py-0.5 text-xs text-purpleneon font-pixel"><i class="fa-solid fa-guitar"></i></div>
+                </div>
+                <div class="text-center p-1"><h3 class="font-pixel text-2xl text-white tracking-wide">Megadeth</h3><a href="https://wa.me/573106259122?text=Hola!%20Quiero%20el%20calendario%20de%20Megadeth" target="_blank" class="mt-2 w-full bg-purpley2k/20 hover:bg-purpley2k text-white font-pixel text-lg py-1 block transition-colors border border-purpley2k/40">PEDIR ESTE</a></div>
+            </div>
+            <div class="bg-darkcard border border-purpley2k/30 p-2.5 flex flex-col justify-between hover:border-purpleneon transition-all duration-300 group rounded-sm">
+                <div class="relative aspect-[3/4] bg-black/60 overflow-hidden mb-3 rounded-sm">
+                    <img src="travis_scott.jpg" alt="Travis Scott Calendario" class="w-full h-full object-cover pointer-events-none group-hover:scale-105 transition-transform duration-500" draggable="false" onerror="this.onerror=null; this.src='https://placehold.co/300x400/111118/a855f7?text=TRAVIS+SCOTT';">
+                    <div class="absolute inset-0 bg-transparent z-10"></div>
+                    <div class="absolute top-2 left-2 z-20 bg-darkbg/80 border border-purpley2k/40 px-2 py-0.5 text-xs text-purpleneon font-pixel"><i class="fa-solid fa-fire"></i></div>
+                </div>
+                <div class="text-center p-1"><h3 class="font-pixel text-2xl text-white tracking-wide">Travis Scott</h3><a href="https://wa.me/573106259122?text=Hola!%20Quiero%20el%20calendario%20de%20Travis%20Scott" target="_blank" class="mt-2 w-full bg-purpley2k/20 hover:bg-purpley2k text-white font-pixel text-lg py-1 block transition-colors border border-purpley2k/40">PEDIR ESTE</a></div>
+            </div>
+            <div class="bg-darkcard border border-purpley2k/30 p-2.5 flex flex-col justify-between hover:border-purpleneon transition-all duration-300 group rounded-sm">
+                <div class="relative aspect-[3/4] bg-black/60 overflow-hidden mb-3 rounded-sm">
+                    <img src="nirvana.jpg" alt="Nirvana Calendario" class="w-full h-full object-cover pointer-events-none group-hover:scale-105 transition-transform duration-500" draggable="false" onerror="this.onerror=null; this.src='https://placehold.co/300x400/111118/a855f7?text=NIRVANA';">
+                    <div class="absolute inset-0 bg-transparent z-10"></div>
+                    <div class="absolute top-2 left-2 z-20 bg-darkbg/80 border border-purpley2k/40 px-2 py-0.5 text-xs text-purpleneon font-pixel"><i class="fa-solid fa-bolt"></i></div>
+                </div>
+                <div class="text-center p-1"><h3 class="font-pixel text-2xl text-white tracking-wide">Nirvana</h3><a href="https://wa.me/573106259122?text=Hola!%20Quiero%20el%20calendario%20de%20Nirvana" target="_blank" class="mt-2 w-full bg-purpley2k/20 hover:bg-purpley2k text-white font-pixel text-lg py-1 block transition-colors border border-purpley2k/40">PEDIR ESTE</a></div>
+            </div>
+            <div class="bg-darkcard border border-purpley2k/30 p-2.5 flex flex-col justify-between hover:border-purpleneon transition-all duration-300 group rounded-sm">
+                <div class="relative aspect-[3/4] bg-black/60 overflow-hidden mb-3 rounded-sm">
+                    <img src="arctic_monkeys.jpg" alt="Arctic Monkeys Calendario" class="w-full h-full object-cover pointer-events-none group-hover:scale-105 transition-transform duration-500" draggable="false" onerror="this.onerror=null; this.src='https://placehold.co/300x400/111118/a855f7?text=ARCTIC+MONKEYS';">
+                    <div class="absolute inset-0 bg-transparent z-10"></div>
+                    <div class="absolute top-2 left-2 z-20 bg-darkbg/80 border border-purpley2k/40 px-2 py-0.5 text-xs text-purpleneon font-pixel"><i class="fa-solid fa-microphone-lines"></i></div>
+                </div>
+                <div class="text-center p-1"><h3 class="font-pixel text-2xl text-white tracking-wide">Arctic Monkeys</h3><a href="https://wa.me/573106259122?text=Hola!%20Quiero%20el%20calendario%20de%20Arctic%20Monkeys" target="_blank" class="mt-2 w-full bg-purpley2k/20 hover:bg-purpley2k text-white font-pixel text-lg py-1 block transition-colors border border-purpley2k/40">PEDIR ESTE</a></div>
+            </div>
+            <div class="bg-darkcard border border-purpley2k/30 p-2.5 flex flex-col justify-between hover:border-purpleneon transition-all duration-300 group rounded-sm">
+                <div class="relative aspect-[3/4] bg-black/60 overflow-hidden mb-3 rounded-sm">
+                    <img src="michael_jackson.jpg" alt="Michael Jackson Calendario" class="w-full h-full object-cover pointer-events-none group-hover:scale-105 transition-transform duration-500" draggable="false" onerror="this.onerror=null; this.src='https://placehold.co/300x400/111118/a855f7?text=MICHAEL+JACKSON';">
+                    <div class="absolute inset-0 bg-transparent z-10"></div>
+                    <div class="absolute top-2 left-2 z-20 bg-darkbg/80 border border-purpley2k/40 px-2 py-0.5 text-xs text-purpleneon font-pixel"><i class="fa-solid fa-star"></i></div>
+                </div>
+                <div class="text-center p-1"><h3 class="font-pixel text-2xl text-white tracking-wide">Michael Jackson</h3><a href="https://wa.me/573106259122?text=Hola!%20Quiero%20el%20calendario%20de%20Michael%20Jackson" target="_blank" class="mt-2 w-full bg-purpley2k/20 hover:bg-purpley2k text-white font-pixel text-lg py-1 block transition-colors border border-purpley2k/40">PEDIR ESTE</a></div>
+            </div>
+            <div class="bg-darkcard border border-purpley2k/30 p-2.5 flex flex-col justify-between hover:border-purpleneon transition-all duration-300 group rounded-sm">
+                <div class="relative aspect-[3/4] bg-black/60 overflow-hidden mb-3 rounded-sm">
+                    <img src="gorillaz.jpg" alt="Gorillaz Calendario" class="w-full h-full object-cover pointer-events-none group-hover:scale-105 transition-transform duration-500" draggable="false" onerror="this.onerror=null; this.src='https://placehold.co/300x400/111118/a855f7?text=GORILLAZ';">
+                    <div class="absolute inset-0 bg-transparent z-10"></div>
+                    <div class="absolute top-2 left-2 z-20 bg-darkbg/80 border border-purpley2k/40 px-2 py-0.5 text-xs text-purpleneon font-pixel"><i class="fa-solid fa-headphones"></i></div>
+                </div>
+                <div class="text-center p-1"><h3 class="font-pixel text-2xl text-white tracking-wide">Gorillaz</h3><a href="https://wa.me/573106259122?text=Hola!%20Quiero%20el%20calendario%20de%20Gorillaz" target="_blank" class="mt-2 w-full bg-purpley2k/20 hover:bg-purpley2k text-white font-pixel text-lg py-1 block transition-colors border border-purpley2k/40">PEDIR ESTE</a></div>
+            </div>
+            <div class="bg-darkcard border border-purpley2k/30 p-2.5 flex flex-col justify-between hover:border-purpleneon transition-all duration-300 group rounded-sm">
+                <div class="relative aspect-[3/4] bg-black/60 overflow-hidden mb-3 rounded-sm">
+                    <img src="daft_punk.jpg" alt="Daft Punk Calendario" class="w-full h-full object-cover pointer-events-none group-hover:scale-105 transition-transform duration-500" draggable="false" onerror="this.onerror=null; this.src='https://placehold.co/300x400/111118/a855f7?text=DAFT+PUNK';">
+                    <div class="absolute inset-0 bg-transparent z-10"></div>
+                    <div class="absolute top-2 left-2 z-20 bg-darkbg/80 border border-purpley2k/40 px-2 py-0.5 text-xs text-purpleneon font-pixel"><i class="fa-solid fa-robot"></i></div>
+                </div>
+                <div class="text-center p-1"><h3 class="font-pixel text-2xl text-white tracking-wide">Daft Punk</h3><a href="https://wa.me/573106259122?text=Hola!%20Quiero%20el%20calendario%20de%20Daft%20Punk" target="_blank" class="mt-2 w-full bg-purpley2k/20 hover:bg-purpley2k text-white font-pixel text-lg py-1 block transition-colors border border-purpley2k/40">PEDIR ESTE</a></div>
+            </div>
+            <div class="bg-darkcard border border-purpley2k/30 p-2.5 flex flex-col justify-between hover:border-purpleneon transition-all duration-300 group rounded-sm">
+                <div class="relative aspect-[3/4] bg-black/60 overflow-hidden mb-3 rounded-sm">
+                    <img src="deftones.jpg" alt="Deftones Calendario" class="w-full h-full object-cover pointer-events-none group-hover:scale-105 transition-transform duration-500" draggable="false" onerror="this.onerror=null; this.src='https://placehold.co/300x400/111118/a855f7?text=DEFTONES';">
+                    <div class="absolute inset-0 bg-transparent z-10"></div>
+                    <div class="absolute top-2 left-2 z-20 bg-darkbg/80 border border-purpley2k/40 px-2 py-0.5 text-xs text-purpleneon font-pixel"><i class="fa-solid fa-skull"></i></div>
+                </div>
+                <div class="text-center p-1"><h3 class="font-pixel text-2xl text-white tracking-wide">Deftones</h3><a href="https://wa.me/573106259122?text=Hola!%20Quiero%20el%20calendario%20de%20Deftones" target="_blank" class="mt-2 w-full bg-purpley2k/20 hover:bg-purpley2k text-white font-pixel text-lg py-1 block transition-colors border border-purpley2k/40">PEDIR ESTE</a></div>
+            </div>
+            <div class="bg-darkcard border border-purpley2k/30 p-2.5 flex flex-col justify-between hover:border-purpleneon transition-all duration-300 group rounded-sm">
+                <div class="relative aspect-[3/4] bg-black/60 overflow-hidden mb-3 rounded-sm">
+                    <img src="pantera.jpg" alt="Pantera Calendario" class="w-full h-full object-cover pointer-events-none group-hover:scale-105 transition-transform duration-500" draggable="false" onerror="this.onerror=null; this.src='https://placehold.co/300x400/111118/a855f7?text=PANTERA';">
+                    <div class="absolute inset-0 bg-transparent z-10"></div>
+                    <div class="absolute top-2 left-2 z-20 bg-darkbg/80 border border-purpley2k/40 px-2 py-0.5 text-xs text-purpleneon font-pixel"><i class="fa-solid fa-bolt-lightning"></i></div>
+                </div>
+                <div class="text-center p-1"><h3 class="font-pixel text-2xl text-white tracking-wide">Pantera</h3><a href="https://wa.me/573106259122?text=Hola!%20Quiero%20el%20calendario%20de%20Pantera" target="_blank" class="mt-2 w-full bg-purpley2k/20 hover:bg-purpley2k text-white font-pixel text-lg py-1 block transition-colors border border-purpley2k/40">PEDIR ESTE</a></div>
+            </div>
+            <div class="bg-darkcard border border-purpley2k/30 p-2.5 flex flex-col justify-between hover:border-purpleneon transition-all duration-300 group rounded-sm">
+                <div class="relative aspect-[3/4] bg-black/60 overflow-hidden mb-3 rounded-sm">
+                    <img src="linkin_park.jpg" alt="Linkin Park Calendario" class="w-full h-full object-cover pointer-events-none group-hover:scale-105 transition-transform duration-500" draggable="false" onerror="this.onerror=null; this.src='https://placehold.co/300x400/111118/a855f7?text=LINKIN+PARK';">
+                    <div class="absolute inset-0 bg-transparent z-10"></div>
+                    <div class="absolute top-2 left-2 z-20 bg-darkbg/80 border border-purpley2k/40 px-2 py-0.5 text-xs text-purpleneon font-pixel"><i class="fa-solid fa-bolt-lightning"></i></div>
+                </div>
+                <div class="text-center p-1"><h3 class="font-pixel text-2xl text-white tracking-wide">Linkin Park</h3><a href="https://wa.me/573106259122?text=Hola!%20Quiero%20el%20calendario%20de%20Linkin%20Park" target="_blank" class="mt-2 w-full bg-purpley2k/20 hover:bg-purpley2k text-white font-pixel text-lg py-1 block transition-colors border border-purpley2k/40">PEDIR ESTE</a></div>
+            </div>
+            <div class="bg-darkcard border border-purpley2k/30 p-2.5 flex flex-col justify-between hover:border-purpleneon transition-all duration-300 group rounded-sm">
+                <div class="relative aspect-[3/4] bg-black/60 overflow-hidden mb-3 rounded-sm">
+                    <img src="wos.jpg" alt="Wos Calendario" class="w-full h-full object-cover pointer-events-none group-hover:scale-105 transition-transform duration-500 brightness-125 contrast-110" draggable="false" onerror="this.onerror=null; this.src='https://placehold.co/300x400/111118/a855f7?text=WOS';">
+                    <div class="absolute inset-0 bg-transparent z-10"></div>
+                    <div class="absolute top-2 left-2 z-20 bg-darkbg/80 border border-purpley2k/40 px-2 py-0.5 text-xs text-purpleneon font-pixel"><i class="fa-solid fa-bolt-lightning"></i></div>
+                </div>
+                <div class="text-center p-1"><h3 class="font-pixel text-2xl text-white tracking-wide">Wos</h3><a href="https://wa.me/573106259122?text=Hola!%20Quiero%20el%20calendario%20de%20Wos" target="_blank" class="mt-2 w-full bg-purpley2k/20 hover:bg-purpley2k text-white font-pixel text-lg py-1 block transition-colors border border-purpley2k/40">PEDIR ESTE</a></div>
+            </div>
+            <div class="bg-darkcard border border-purpley2k/30 p-2.5 flex flex-col justify-between hover:border-purpleneon transition-all duration-300 group rounded-sm">
+                <div class="relative aspect-[3/4] bg-black/60 overflow-hidden mb-3 rounded-sm">
+                    <img src="guns_n_roses.jpg" alt="Guns N' Roses Calendario" class="w-full h-full object-cover pointer-events-none group-hover:scale-105 transition-transform duration-500" draggable="false" onerror="this.onerror=null; this.src='https://placehold.co/300x400/111118/a855f7?text=GUNS+N+ROSES';">
+                    <div class="absolute inset-0 bg-transparent z-10"></div>
+                    <div class="absolute top-2 left-2 z-20 bg-darkbg/80 border border-purpley2k/40 px-2 py-0.5 text-xs text-purpleneon font-pixel"><i class="fa-solid fa-bolt-lightning"></i></div>
+                </div>
+                <div class="text-center p-1"><h3 class="font-pixel text-2xl text-white tracking-wide">Guns N' Roses</h3><a href="https://wa.me/573106259122?text=Hola!%20Quiero%20el%20calendario%20de%20Guns%20N%20Roses" target="_blank" class="mt-2 w-full bg-purpley2k/20 hover:bg-purpley2k text-white font-pixel text-lg py-1 block transition-colors border border-purpley2k/40">PEDIR ESTE</a></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4.5 MENÚ ROTATIVO: CALENDARIO DE 12 PÁGINAS + PORTADA -->
+    <section id="calendario-12" class="py-20 bg-darkcard/70 border-t border-purpley2k/30 relative overflow-hidden">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <div class="inline-flex items-center gap-2 bg-purpley2k/15 border border-purpley2k/40 px-4 py-1 mb-3 rounded-full">
+                    <i class="fa-solid fa-layer-group text-purpleneon text-sm"></i>
+                    <span class="font-pixel text-base sm:text-lg text-purpleneon tracking-widest">EDICIÓN COLECCIONISTA • 13 PÓSTERS DESPRENDIBLES</span>
+                </div>
+                <h2 class="font-pixel text-5xl sm:text-6xl text-white tracking-widest mb-2">CALENDARIO 12 PÁGINAS + PORTADAS</h2>
+                <p class="text-gray-300 text-base sm:text-lg max-w-2xl mx-auto">Explora cada página mes a mes en nuestro visor rotativo. Al terminar el año puedes recortar cada hoja y usarlas como pósters en tu pared.</p>
+                <div class="w-24 h-1 bg-gradient-to-r from-transparent via-purpley2k to-transparent mx-auto mt-4"></div>
+            </div>
+
+            <div class="bg-darkbg border border-purpley2k/40 p-5 sm:p-8 rounded-sm glow-purple">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-7 flex flex-col items-center">
+                        <div class="relative w-full max-w-2xl aspect-[4/3] bg-darkcard border-2 border-purpley2k/50 rounded-sm overflow-hidden shadow-2xl group">
+                            <div id="carousel-badge" class="absolute top-3 left-3 z-20 bg-purpley2k text-white font-pixel text-lg px-3 py-0.5 tracking-wider shadow-md">PORTADA OFICIAL</div>
+                            <div id="carousel-counter" class="absolute top-3 right-3 z-20 bg-darkbg/90 border border-purpley2k/50 text-purpleneon font-pixel text-lg px-2.5 py-0.5">1 / 13</div>
+                            <img id="carousel-img" src="cal12_portada.jpg" alt="Calendario 12 Páginas Vista" class="w-full h-full object-cover pointer-events-none animate-slide" draggable="false" onerror="this.onerror=null; this.src='https://placehold.co/600x450/111118/a855f7?text=PORTADA+CALENDARIO+12+PAGS';">
+                            <div class="absolute inset-0 bg-transparent z-10"></div>
+                            <button onclick="prevSlide()" aria-label="Anterior" class="absolute left-2 top-1/2 -translate-y-1/2 z-30 w-11 h-11 bg-darkbg/85 hover:bg-purpley2k text-white border border-purpley2k/60 rounded-sm flex items-center justify-center transition-all hover:scale-110 active:scale-95"><i class="fa-solid fa-chevron-left text-xl"></i></button>
+                            <button onclick="nextSlide()" aria-label="Siguiente" class="absolute right-2 top-1/2 -translate-y-1/2 z-30 w-11 h-11 bg-darkbg/85 hover:bg-purpley2k text-white border border-purpley2k/60 rounded-sm flex items-center justify-center transition-all hover:scale-110 active:scale-95"><i class="fa-solid fa-chevron-right text-xl"></i></button>
+                        </div>
+                        <div id="carousel-thumbs" class="flex items-center gap-2 overflow-x-auto w-full max-w-2xl py-3 mt-3 px-1"></div>
+                    </div>
+
+                    <div class="lg:col-span-5 flex flex-col justify-between space-y-6 text-center lg:text-left">
+                        <div>
+                            <span class="font-pixel text-xl text-purpleneon tracking-widest uppercase">VISTA PREVIA DE HOJA</span>
+                            <h3 id="carousel-title" class="font-pixel text-4xl sm:text-5xl text-white tracking-wide mt-1 mb-3">PORTADA DE COLECCIÓN</h3>
+                            <p id="carousel-desc" class="text-gray-300 text-base leading-relaxed">Portada principal impresa en papel de alto gramaje con acabado brillante/mate y anillado superior listo para colgar.</p>
+                        </div>
+                        <div class="bg-darkcard border border-purpley2k/40 p-5 rounded-sm">
+                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-purpley2k/20 pb-3 mb-3">
+                                <span class="text-gray-300 font-semibold">Calendario Completo (12 Meses + Portada):</span>
+                                <span class="font-pixel text-4xl text-white">$28.000 COP</span>
+                            </div>
+                            <ul class="space-y-2 text-sm text-gray-300 text-left">
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-purpleneon"></i> <span>13 diseños exclusivos en total (1 portada + 12 meses).</span></li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-purpleneon"></i> <span>Puedes pedirlo de tu artista favorito o surtido.</span></li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-purpleneon"></i> <span>Cada hoja se convierte en un póster decorativo.</span></li>
+                            </ul>
+                        </div>
+                        <div class="flex flex-col sm:flex-row gap-3">
+                            <a href="https://wa.me/573106259122?text=Hola%20Darketos!%20Quiero%20pedir%20el%20Calendario%20de%2012%20Paginas%20+%20Portada%20($28.000)" target="_blank" class="flex-1 bg-purpley2k hover:bg-purpleglow text-white font-pixel text-2xl py-3 px-6 text-center transition-all glow-purple hover:scale-105 flex items-center justify-center gap-2 rounded-sm"><i class="fa-brands fa-whatsapp text-2xl"></i> <span>PEDIR ESTE CALENDARIO</span></a>
+                            <button onclick="toggleAutoPlay()" id="autoplay-btn" class="border border-purpley2k/50 hover:border-purpleneon bg-darkcard text-purpleneon font-pixel text-xl py-3 px-5 transition-all rounded-sm flex items-center justify-center gap-2"><i class="fa-solid fa-pause" id="autoplay-icon"></i> <span id="autoplay-text">AUTO</span></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4.6 MENÚ ROTATIVO #2: CALENDARIO 12 PÁGINAS + PORTADA (EDICIÓN EMINEM) -->
+    <section id="calendario-eminem" class="py-20 bg-darkbg border-t border-purpley2k/30 relative overflow-hidden">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <div class="inline-flex items-center gap-2 bg-purpley2k/15 border border-purpley2k/40 px-4 py-1 mb-3 rounded-full">
+                    <i class="fa-solid fa-compact-disc text-purpleneon text-sm"></i>
+                    <span class="font-pixel text-base sm:text-lg text-purpleneon tracking-widest">EDICIÓN ESPECIAL EMINEM • 13 PÓSTERS DESPRENDIBLES</span>
+                </div>
+                <h2 class="font-pixel text-5xl sm:text-6xl text-white tracking-widest mb-2">CALENDARIO EMINEM (12 PÁGINAS)</h2>
+                <p class="text-gray-300 text-base sm:text-lg max-w-2xl mx-auto">Recorre cada hoja del calendario edición especial de Eminem. Al finalizar el año cada mes se convierte en un póster de colección.</p>
+                <div class="w-24 h-1 bg-gradient-to-r from-transparent via-purpley2k to-transparent mx-auto mt-4"></div>
+            </div>
+
+            <div class="bg-darkcard/70 border border-purpley2k/40 p-5 sm:p-8 rounded-sm glow-purple">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-7 flex flex-col items-center">
+                        <div class="relative w-full max-w-2xl aspect-[4/3] bg-darkbg border-2 border-purpley2k/50 rounded-sm overflow-hidden shadow-2xl group">
+                            <div id="eminem-carousel-badge" class="absolute top-3 left-3 z-20 bg-purpley2k text-white font-pixel text-lg px-3 py-0.5 tracking-wider shadow-md">PORTADA EMINEM</div>
+                            <div id="eminem-carousel-counter" class="absolute top-3 right-3 z-20 bg-darkbg/90 border border-purpley2k/50 text-purpleneon font-pixel text-lg px-2.5 py-0.5">1 / 13</div>
+                            <img id="eminem-carousel-img" src="cal_eminem_portada.jpg" alt="Calendario Eminem 12 Páginas Vista" class="w-full h-full object-cover pointer-events-none animate-slide" draggable="false" onerror="this.onerror=null; this.src='https://placehold.co/600x450/111118/a855f7?text=PORTADA+CALENDARIO+EMINEM';">
+                            <div class="absolute inset-0 bg-transparent z-10"></div>
+                            <button onclick="prevEminemSlide()" aria-label="Anterior Eminem" class="absolute left-2 top-1/2 -translate-y-1/2 z-30 w-11 h-11 bg-darkbg/85 hover:bg-purpley2k text-white border border-purpley2k/60 rounded-sm flex items-center justify-center transition-all hover:scale-110 active:scale-95"><i class="fa-solid fa-chevron-left text-xl"></i></button>
+                            <button onclick="nextEminemSlide()" aria-label="Siguiente Eminem" class="absolute right-2 top-1/2 -translate-y-1/2 z-30 w-11 h-11 bg-darkbg/85 hover:bg-purpley2k text-white border border-purpley2k/60 rounded-sm flex items-center justify-center transition-all hover:scale-110 active:scale-95"><i class="fa-solid fa-chevron-right text-xl"></i></button>
+                        </div>
+                        <div id="eminem-carousel-thumbs" class="flex items-center gap-2 overflow-x-auto w-full max-w-2xl py-3 mt-3 px-1"></div>
+                    </div>
+
+                    <div class="lg:col-span-5 flex flex-col justify-between space-y-6 text-center lg:text-left">
+                        <div>
+                            <span class="font-pixel text-xl text-purpleneon tracking-widest uppercase">EDICIÓN EXCLUSIVA • EMINEM</span>
+                            <h3 id="eminem-carousel-title" class="font-pixel text-4xl sm:text-5xl text-white tracking-wide mt-1 mb-3">PORTADA EMINEM</h3>
+                            <p id="eminem-carousel-desc" class="text-gray-300 text-base leading-relaxed">Portada exclusiva de Eminem impresa en papel de alto gramaje con acabado profesional y anillado superior listo para colgar.</p>
+                        </div>
+                        <div class="bg-darkbg border border-purpley2k/40 p-5 rounded-sm">
+                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-purpley2k/20 pb-3 mb-3">
+                                <span class="text-gray-300 font-semibold">Calendario Eminem (12 Meses + Portada):</span>
+                                <span class="font-pixel text-4xl text-white">$28.000 COP</span>
+                            </div>
+                            <ul class="space-y-2 text-sm text-gray-300 text-left">
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-purpleneon"></i> <span>13 diseños exclusivos de Eminem / Slim Shady.</span></li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-purpleneon"></i> <span>Formato horizontal coleccionable de alta nitidez.</span></li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-purpleneon"></i> <span>Cada hoja se convierte en un póster decorativo.</span></li>
+                            </ul>
+                        </div>
+                        <div class="flex flex-col sm:flex-row gap-3">
+                            <a href="https://wa.me/573106259122?text=Hola%20Darketos!%20Quiero%20pedir%20el%20Calendario%20de%20Eminem%20de%2012%20Paginas%20+%20Portada%20($28.000)" target="_blank" class="flex-1 bg-purpley2k hover:bg-purpleglow text-white font-pixel text-2xl py-3 px-6 text-center transition-all glow-purple hover:scale-105 flex items-center justify-center gap-2 rounded-sm"><i class="fa-brands fa-whatsapp text-2xl"></i> <span>PEDIR DE EMINEM</span></a>
+                            <button onclick="toggleEminemAutoPlay()" id="eminem-autoplay-btn" class="border border-purpley2k/50 hover:border-purpleneon bg-darkbg text-purpleneon font-pixel text-xl py-3 px-5 transition-all rounded-sm flex items-center justify-center gap-2"><i class="fa-solid fa-pause" id="eminem-autoplay-icon"></i> <span id="eminem-autoplay-text">AUTO</span></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. SECCIÓN DE CALCAS / STICKERS Y2K -->
+    <section id="calcas" class="py-20 bg-darkcard/40 border-t border-purpley2k/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <div class="inline-flex items-center gap-2 bg-purpley2k/10 border border-purpley2k/40 px-3 py-1 mb-3 rounded-full">
+                    <i class="fa-solid fa-skull-crossbones text-purpleneon text-sm"></i>
+                    <span class="font-pixel text-base text-purpleneon tracking-widest">VINILO ADHESIVO & TROQUELADO</span>
+                </div>
+                <h2 class="font-pixel text-5xl sm:text-6xl text-white tracking-widest mb-2">CALCAS Y STICKERS Y2K</h2>
+                <p class="text-gray-400 text-lg max-w-2xl mx-auto">Elige entre nuestro catálogo de calcas sueltas, la edición exclusiva de Barderos o mándanos tus propios diseños.</p>
+                <div class="w-24 h-1 bg-gradient-to-r from-transparent via-purpley2k to-transparent mx-auto mt-4"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
+                <div class="bg-darkcard border border-purpley2k/30 p-4 flex flex-col justify-between hover:border-purpleneon transition-all duration-300 group rounded-sm glow-card">
+                    <div class="relative aspect-[4/3] bg-transparent overflow-hidden mb-4 rounded-sm">
+                        <img src="calcas_fisicas.png" alt="Calcas Sueltas Darketos" class="w-full h-full object-contain pointer-events-none group-hover:scale-105 transition-transform duration-500" draggable="false" onerror="this.onerror=null; this.src='https://placehold.co/600x450/111118/a855f7?text=CALCAS+SUELTAS';">
+                        <div class="absolute inset-0 bg-transparent z-10"></div>
+                        <div class="absolute top-2 left-2 z-20 bg-purpley2k text-white px-2.5 py-0.5 text-sm font-pixel tracking-wider shadow-md">LISTAS PARA ENVIAR</div>
+                    </div>
+                    <div class="text-center p-2">
+                        <h3 class="font-pixel text-3xl text-white tracking-wide mb-2">CALCAS SUELTAS / CATÁLOGO</h3>
+                        <p class="text-sm text-gray-400 mb-5">Calcas troqueladas con corte blanco y diseños Y2K, anime y bandas listas para pegar en tu laptop, celular o cuadernos.</p>
+                        <a href="https://wa.me/573106259122?text=Hola%20Darketos!%20Quiero%20pedir%20calcas%20sueltas%20del%20catalogo" target="_blank" class="w-full bg-purpley2k/20 hover:bg-purpley2k text-white font-pixel text-2xl py-2.5 block transition-colors border border-purpley2k/40">PEDIR CALCAS SUELTAS</a>
+                    </div>
+                </div>
+
+                <div class="bg-darkcard border border-purpleneon/60 p-4 flex flex-col justify-between hover:border-purpleneon transition-all duration-300 group rounded-sm glow-card relative">
+                    <div class="relative aspect-[4/3] bg-transparent overflow-hidden mb-4 rounded-sm">
+                        <img src="calcas_barderos.png" alt="Calcas Exclusivas Barderos" class="w-full h-full object-contain pointer-events-none group-hover:scale-105 transition-transform duration-500" draggable="false" onerror="this.onerror=null; this.src='https://placehold.co/600x450/111118/c084fc?text=CALCAS+BARDEROS';">
+                        <div class="absolute inset-0 bg-transparent z-10"></div>
+                        <div class="absolute top-2 left-2 z-20 bg-gradient-to-r from-purpley2k to-purpleneon text-white px-2.5 py-0.5 text-sm font-pixel tracking-wider shadow-md">EDICIÓN EXCLUSIVA</div>
+                    </div>
+                    <div class="text-center p-2">
+                        <h3 class="font-pixel text-3xl text-white tracking-wide mb-2">CALCAS EXCLUSIVAS BARDEROS</h3>
+                        <p class="text-sm text-gray-400 mb-5">Pack especial de edición limitada inspirado en Barderos. Vinilo adhesivo de alta resistencia y corte preciso.</p>
+                        <a href="https://wa.me/573106259122?text=Hola%20Darketos!%20Quiero%20pedir%20las%20calcas%20exclusivas%20de%20Barderos" target="_blank" class="w-full bg-purpley2k hover:bg-purpleglow text-white font-pixel text-2xl py-2.5 block transition-all glow-purple">PEDIR DE BARDEROS</a>
+                    </div>
+                </div>
+
+                <div class="bg-darkcard border border-purpley2k/30 p-4 flex flex-col justify-between hover:border-purpleneon transition-all duration-300 group rounded-sm glow-card">
+                    <div class="relative aspect-[4/3] bg-black/60 overflow-hidden mb-4 rounded-sm">
+                        <img src="calcas_personalizadas.jpg" alt="Calcas Personalizadas Darketos" class="w-full h-full object-cover pointer-events-none group-hover:scale-105 transition-transform duration-500" draggable="false" onerror="this.onerror=null; this.src='https://placehold.co/600x450/111118/a855f7?text=TUS+DISENOS+AQUI';">
+                        <div class="absolute inset-0 bg-transparent z-10"></div>
+                        <div class="absolute top-2 left-2 z-20 bg-darkbg/90 border border-purpley2k/60 text-purpleneon px-2.5 py-0.5 text-sm font-pixel tracking-wider shadow-md">A TU MEDIDA</div>
+                    </div>
+                    <div class="text-center p-2">
+                        <h3 class="font-pixel text-3xl text-white tracking-wide mb-2">CALCAS PERSONALIZADAS</h3>
+                        <p class="text-sm text-gray-400 mb-5">Envíanos tus propias imágenes, ilustraciones o el logo de tu marca y armamos tu planilla o pack personalizado con corte preciso.</p>
+                        <a href="https://wa.me/573106259122?text=Hola%20Darketos!%20Quiero%20cotizar%20unas%20calcas%20personalizadas" target="_blank" class="w-full bg-purpley2k/20 hover:bg-purpley2k text-white font-pixel text-2xl py-2.5 block transition-colors border border-purpley2k/40">PERSONALIZAR MIS CALCAS</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5.5 MENÚ INTERACTIVO DE PÓSTERS (ACORDEÓN EXPANDIBLE - 8 DISEÑOS) -->
+    <section id="posters" class="py-20 bg-darkbg border-t border-purpley2k/30 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-10">
+                <div class="inline-flex items-center gap-2 bg-purpley2k/10 border border-purpley2k/40 px-3 py-1 mb-3 rounded-full">
+                    <i class="fa-solid fa-expand text-purpleneon text-sm"></i>
+                    <span class="font-pixel text-base text-purpleneon tracking-widest">GALERÍA INTERACTIVA • 33 X 48 CM</span>
+                </div>
+                <h2 class="font-pixel text-5xl sm:text-6xl text-white tracking-widest mb-2">COLECCIÓN DE PÓSTERS</h2>
+                <p class="text-gray-400 text-lg max-w-2xl mx-auto">Pasa el cursor o toca cada panel para desplegar el arte completo.</p>
+                
+                <div class="mt-6 inline-flex bg-darkcard border border-purpley2k/40 p-1 rounded-sm gap-1">
+                    <button type="button" onclick="setPosterFormat('Solo Lámina (33x48 cm) - $9.000 COP', this)" class="poster-format-btn bg-purpley2k text-white font-pixel text-lg sm:text-xl px-4 py-1.5 transition-all">SOLO LÁMINA ($9.000)</button>
+                    <button type="button" onclick="setPosterFormat('Con Retablo de Madera - $14.000 COP', this)" class="poster-format-btn text-gray-300 hover:text-white font-pixel text-lg sm:text-xl px-4 py-1.5 transition-all">CON RETABLO ($14.000)</button>
+                </div>
+            </div>
+
+            <div id="posters-accordion" class="flex flex-col lg:flex-row gap-3 h-auto lg:h-[540px] w-full">
+                <!-- PÓSTER 01 -->
+                <div onclick="activatePoster(this)" onmouseenter="activatePoster(this)" class="poster-panel active relative flex-[3.5] min-h-[380px] lg:min-h-0 bg-darkcard border border-purpleneon rounded-sm overflow-hidden cursor-pointer transition-all duration-500 ease-out group shadow-[0_0_25px_rgba(168,85,247,0.3)]">
+                    <img src="poster_1.jpg" alt="Póster 01 Darketos" class="w-full h-full object-cover pointer-events-none transition-transform duration-700 group-hover:scale-105" draggable="false" onerror="this.onerror=null; this.src='https://placehold.co/600x800/111118/a855f7?text=POSTER+01';">
+                    <div class="absolute inset-0 bg-gradient-to-t from-darkbg via-transparent to-transparent opacity-90"></div>
+                    <div class="absolute inset-0 bg-transparent z-10"></div>
+                    <div class="poster-collapsed-label hidden lg:flex absolute inset-0 items-center justify-center z-20 pointer-events-none"><span class="font-pixel text-3xl text-white tracking-widest -rotate-90 whitespace-nowrap bg-darkbg/80 border border-purpley2k/50 px-4 py-1">#01 • DISEÑO 01</span></div>
+                    <div class="poster-expanded-info absolute bottom-0 left-0 right-0 p-5 sm:p-6 z-20 flex flex-col sm:flex-row sm:items-end justify-between gap-4 transition-opacity duration-300">
+                        <div><span class="bg-purpley2k text-white font-pixel text-sm px-2.5 py-0.5 tracking-widest">EDICIÓN #01</span><h3 class="font-pixel text-3xl sm:text-4xl text-white mt-1 tracking-wide">PÓSTER ARTÍSTICO #01</h3><p class="text-xs text-gray-300">Impresión en alta definición • Papel propalcote 300g o retablo.</p></div>
+                        <a href="https://wa.me/573106259122?text=Hola%20Darketos!%20Quiero%20pedir%20el%20Poster%20%2301%20(Solo%20L%C3%A1mina%20-%20%249.000)" data-poster-name="Poster #01" target="_blank" class="poster-wa-btn bg-purpley2k hover:bg-purpleglow text-white font-pixel text-xl px-5 py-2.5 tracking-wider text-center whitespace-nowrap transition-all glow-purple">PEDIR PÓSTER #01</a>
+                    </div>
+                </div>
+
+                <!-- PÓSTER 02 -->
+                <div onclick="activatePoster(this)" onmouseenter="activatePoster(this)" class="poster-panel relative flex-1 min-h-[120px] lg:min-h-0 bg-darkcard border border-purpley2k/30 hover:border-purpleneon rounded-sm overflow-hidden cursor-pointer transition-all duration-500 ease-out group">
+                    <img src="poster_2.jpg" alt="Póster 02 Darketos" class="w-full h-full object-cover pointer-events-none opacity-90 group-hover:opacity-100 transition-all duration-700" draggable="false" onerror="this.onerror=null; this.src='https://placehold.co/600x800/111118/8b5cf6?text=POSTER+02';">
+                    <div class="absolute inset-0 bg-gradient-to-t from-darkbg via-transparent to-transparent"></div>
+                    <div class="absolute inset-0 bg-transparent z-10"></div>
+                    <div class="poster-collapsed-label flex absolute inset-0 items-center justify-center z-20 pointer-events-none"><span class="font-pixel text-2xl sm:text-3xl text-white tracking-widest lg:-rotate-90 whitespace-nowrap bg-darkbg/80 border border-purpley2k/50 px-4 py-1">#02 • DISEÑO 02</span></div>
+                    <div class="poster-expanded-info hidden absolute bottom-0 left-0 right-0 p-5 sm:p-6 z-20 flex-col sm:flex-row sm:items-end justify-between gap-4">
+                        <div><span class="bg-purpley2k text-white font-pixel text-sm px-2.5 py-0.5 tracking-widest">EDICIÓN #02</span><h3 class="font-pixel text-3xl sm:text-4xl text-white mt-1 tracking-wide">PÓSTER ARTÍSTICO #02</h3><p class="text-xs text-gray-300">Impresión en alta definición • Papel propalcote 300g o retablo.</p></div>
+                        <a href="https://wa.me/573106259122?text=Hola%20Darketos!%20Quiero%20pedir%20el%20Poster%20%2302%20(Solo%20L%C3%A1mina%20-%20%249.000)" data-poster-name="Poster #02" target="_blank" class="poster-wa-btn bg-purpley2k hover:bg-purpleglow text-white font-pixel text-xl px-5 py-2.5 tracking-wider text-center whitespace-nowrap transition-all glow-purple">PEDIR PÓSTER #02</a>
+                    </div>
+                </div>
+
+                <!-- PÓSTER 03 -->
+                <div onclick="activatePoster(this)" onmouseenter="activatePoster(this)" class="poster-panel relative flex-1 min-h-[120px] lg:min-h-0 bg-darkcard border border-purpley2k/30 hover:border-purpleneon rounded-sm overflow-hidden cursor-pointer transition-all duration-500 ease-out group">
+                    <img src="poster_3.jpg" alt="Póster 03 Darketos" class="w-full h-full object-cover pointer-events-none opacity-90 group-hover:opacity-100 transition-all duration-700" draggable="false" onerror="this.onerror=null; this.src='https://placehold.co/600x800/111118/8b5cf6?text=POSTER+03';">
+                    <div class="absolute inset-0 bg-gradient-to-t from-darkbg via-transparent to-transparent"></div>
+                    <div class="absolute inset-0 bg-transparent z-10"></div>
+                    <div class="poster-collapsed-label flex absolute inset-0 items-center justify-center z-20 pointer-events-none"><span class="font-pixel text-2xl sm:text-3xl text-white tracking-widest lg:-rotate-90 whitespace-nowrap bg-darkbg/80 border border-purpley2k/50 px-4 py-1">#03 • DISEÑO 03</span></div>
+                    <div class="poster-expanded-info hidden absolute bottom-0 left-0 right-0 p-5 sm:p-6 z-20 flex-col sm:flex-row sm:items-end justify-between gap-4">
+                        <div><span class="bg-purpley2k text-white font-pixel text-sm px-2.5 py-0.5 tracking-widest">EDICIÓN #03</span><h3 class="font-pixel text-3xl sm:text-4xl text-white mt-1 tracking-wide">PÓSTER ARTÍSTICO #03</h3><p class="text-xs text-gray-300">Impresión en alta definición • Papel propalcote 300g o retablo.</p></div>
+                        <a href="https://wa.me/573106259122?text=Hola%20Darketos!%20Quiero%20pedir%20el%20Poster%20%2303%20(Solo%20L%C3%A1mina%20-%20%249.000)" data-poster-name="Poster #03" target="_blank" class="poster-wa-btn bg-purpley2k hover:bg-purpleglow text-white font-pixel text-xl px-5 py-2.5 tracking-wider text-center whitespace-nowrap transition-all glow-purple">PEDIR PÓSTER #03</a>
+                    </div>
+                </div>
+
+                <!-- PÓSTER 04 -->
+                <div onclick="activatePoster(this)" onmouseenter="activatePoster(this)" class="poster-panel relative flex-1 min-h-[120px] lg:min-h-0 bg-darkcard border border-purpley2k/30 hover:border-purpleneon rounded-sm overflow-hidden cursor-pointer transition-all duration-500 ease-out group">
+                    <img src="poster_4.jpg" alt="Póster 04 Darketos" class="w-full h-full object-cover pointer-events-none opacity-90 group-hover:opacity-100 transition-all duration-700" draggable="false" onerror="this.onerror=null; this.src='https://placehold.co/600x800/111118/8b5cf6?text=POSTER+04';">
+                    <div class="absolute inset-0 bg-gradient-to-t from-darkbg via-transparent to-transparent"></div>
+                    <div class="absolute inset-0 bg-transparent z-10"></div>
+                    <div class="poster-collapsed-label flex absolute inset-0 items-center justify-center z-20 pointer-events-none"><span class="font-pixel text-2xl sm:text-3xl text-white tracking-widest lg:-rotate-90 whitespace-nowrap bg-darkbg/80 border border-purpley2k/50 px-4 py-1">#04 • DISEÑO 04</span></div>
+                    <div class="poster-expanded-info hidden absolute bottom-0 left-0 right-0 p-5 sm:p-6 z-20 flex-col sm:flex-row sm:items-end justify-between gap-4">
+                        <div><span class="bg-purpley2k text-white font-pixel text-sm px-2.5 py-0.5 tracking-widest">EDICIÓN #04</span><h3 class="font-pixel text-3xl sm:text-4xl text-white mt-1 tracking-wide">PÓSTER ARTÍSTICO #04</h3><p class="text-xs text-gray-300">Impresión en alta definición • Papel propalcote 300g o retablo.</p></div>
+                        <a href="https://wa.me/573106259122?text=Hola%20Darketos!%20Quiero%20pedir%20el%20Poster%20%2304%20(Solo%20L%C3%A1mina%20-%20%249.000)" data-poster-name="Poster #04" target="_blank" class="poster-wa-btn bg-purpley2k hover:bg-purpleglow text-white font-pixel text-xl px-5 py-2.5 tracking-wider text-center whitespace-nowrap transition-all glow-purple">PEDIR PÓSTER #04</a>
+                    </div>
+                </div>
+
+                <!-- PÓSTER 05 -->
+                <div onclick="activatePoster(this)" onmouseenter="activatePoster(this)" class="poster-panel relative flex-1 min-h-[120px] lg:min-h-0 bg-darkcard border border-purpley2k/30 hover:border-purpleneon rounded-sm overflow-hidden cursor-pointer transition-all duration-500 ease-out group">
+                    <img src="poster_5.jpg" alt="Póster 05 Darketos" class="w-full h-full object-cover pointer-events-none opacity-90 group-hover:opacity-100 transition-all duration-700" draggable="false" onerror="this.onerror=null; this.src='https://placehold.co/600x800/111118/8b5cf6?text=POSTER+05';">
+                    <div class="absolute inset-0 bg-gradient-to-t from-darkbg via-transparent to-transparent"></div>
+                    <div class="absolute inset-0 bg-transparent z-10"></div>
+                    <div class="poster-collapsed-label flex absolute inset-0 items-center justify-center z-20 pointer-events-none"><span class="font-pixel text-2xl sm:text-3xl text-white tracking-widest lg:-rotate-90 whitespace-nowrap bg-darkbg/80 border border-purpley2k/50 px-4 py-1">#05 • DISEÑO 05</span></div>
+                    <div class="poster-expanded-info hidden absolute bottom-0 left-0 right-0 p-5 sm:p-6 z-20 flex-col sm:flex-row sm:items-end justify-between gap-4">
+                        <div><span class="bg-purpley2k text-white font-pixel text-sm px-2.5 py-0.5 tracking-widest">EDICIÓN #05</span><h3 class="font-pixel text-3xl sm:text-4xl text-white mt-1 tracking-wide">PÓSTER ARTÍSTICO #05</h3><p class="text-xs text-gray-300">Impresión en alta definición • Papel propalcote 300g o retablo.</p></div>
+                        <a href="https://wa.me/573106259122?text=Hola%20Darketos!%20Quiero%20pedir%20el%20Poster%20%2305%20(Solo%20L%C3%A1mina%20-%20%249.000)" data-poster-name="Poster #05" target="_blank" class="poster-wa-btn bg-purpley2k hover:bg-purpleglow text-white font-pixel text-xl px-5 py-2.5 tracking-wider text-center whitespace-nowrap transition-all glow-purple">PEDIR PÓSTER #05</a>
+                    </div>
+                </div>
+
+                <!-- PÓSTER 06 -->
+                <div onclick="activatePoster(this)" onmouseenter="activatePoster(this)" class="poster-panel relative flex-1 min-h-[120px] lg:min-h-0 bg-darkcard border border-purpley2k/30 hover:border-purpleneon rounded-sm overflow-hidden cursor-pointer transition-all duration-500 ease-out group">
+                    <img src="poster_6.jpg" alt="Póster 06 Darketos" class="w-full h-full object-cover pointer-events-none opacity-90 group-hover:opacity-100 transition-all duration-700" draggable="false" onerror="this.onerror=null; this.src='https://placehold.co/600x800/111118/8b5cf6?text=POSTER+06';">
+                    <div class="absolute inset-0 bg-gradient-to-t from-darkbg via-transparent to-transparent"></div>
+                    <div class="absolute inset-0 bg-transparent z-10"></div>
+                    <div class="poster-collapsed-label flex absolute inset-0 items-center justify-center z-20 pointer-events-none"><span class="font-pixel text-2xl sm:text-3xl text-white tracking-widest lg:-rotate-90 whitespace-nowrap bg-darkbg/80 border border-purpley2k/50 px-4 py-1">#06 • DISEÑO 06</span></div>
+                    <div class="poster-expanded-info hidden absolute bottom-0 left-0 right-0 p-5 sm:p-6 z-20 flex-col sm:flex-row sm:items-end justify-between gap-4">
+                        <div><span class="bg-purpley2k text-white font-pixel text-sm px-2.5 py-0.5 tracking-widest">EDICIÓN #06</span><h3 class="font-pixel text-3xl sm:text-4xl text-white mt-1 tracking-wide">PÓSTER ARTÍSTICO #06</h3><p class="text-xs text-gray-300">Impresión en alta definición • Papel propalcote 300g o retablo.</p></div>
+                        <a href="https://wa.me/573106259122?text=Hola%20Darketos!%20Quiero%20pedir%20el%20Poster%20%2306%20(Solo%20L%C3%A1mina%20-%20%249.000)" data-poster-name="Poster #06" target="_blank" class="poster-wa-btn bg-purpley2k hover:bg-purpleglow text-white font-pixel text-xl px-5 py-2.5 tracking-wider text-center whitespace-nowrap transition-all glow-purple">PEDIR PÓSTER #06</a>
+                    </div>
+                </div>
+
+                <!-- PÓSTER 07 -->
+                <div onclick="activatePoster(this)" onmouseenter="activatePoster(this)" class="poster-panel relative flex-1 min-h-[120px] lg:min-h-0 bg-darkcard border border-purpley2k/30 hover:border-purpleneon rounded-sm overflow-hidden cursor-pointer transition-all duration-500 ease-out group">
+                    <img src="poster_7.jpg" alt="Póster 07 Darketos" class="w-full h-full object-cover pointer-events-none opacity-90 group-hover:opacity-100 transition-all duration-700" draggable="false" onerror="this.onerror=null; this.src='https://placehold.co/600x800/111118/8b5cf6?text=POSTER+07';">
+                    <div class="absolute inset-0 bg-gradient-to-t from-darkbg via-transparent to-transparent"></div>
+                    <div class="absolute inset-0 bg-transparent z-10"></div>
+                    <div class="poster-collapsed-label flex absolute inset-0 items-center justify-center z-20 pointer-events-none"><span class="font-pixel text-2xl sm:text-3xl text-white tracking-widest lg:-rotate-90 whitespace-nowrap bg-darkbg/80 border border-purpley2k/50 px-4 py-1">#07 • DISEÑO 07</span></div>
+                    <div class="poster-expanded-info hidden absolute bottom-0 left-0 right-0 p-5 sm:p-6 z-20 flex-col sm:flex-row sm:items-end justify-between gap-4">
+                        <div><span class="bg-purpley2k text-white font-pixel text-sm px-2.5 py-0.5 tracking-widest">EDICIÓN #07</span><h3 class="font-pixel text-3xl sm:text-4xl text-white mt-1 tracking-wide">PÓSTER ARTÍSTICO #07</h3><p class="text-xs text-gray-300">Impresión en alta definición • Papel propalcote 300g o retablo.</p></div>
+                        <a href="https://wa.me/573106259122?text=Hola%20Darketos!%20Quiero%20pedir%20el%20Poster%20%2307%20(Solo%20L%C3%A1mina%20-%20%249.000)" data-poster-name="Poster #07" target="_blank" class="poster-wa-btn bg-purpley2k hover:bg-purpleglow text-white font-pixel text-xl px-5 py-2.5 tracking-wider text-center whitespace-nowrap transition-all glow-purple">PEDIR PÓSTER #07</a>
+                    </div>
+                </div>
+
+                <!-- PÓSTER 08 -->
+                <div onclick="activatePoster(this)" onmouseenter="activatePoster(this)" class="poster-panel relative flex-1 min-h-[120px] lg:min-h-0 bg-darkcard border border-purpley2k/30 hover:border-purpleneon rounded-sm overflow-hidden cursor-pointer transition-all duration-500 ease-out group">
+                    <img src="poster_8.jpg" alt="Póster 08 Darketos" class="w-full h-full object-cover pointer-events-none opacity-90 group-hover:opacity-100 transition-all duration-700" draggable="false" onerror="this.onerror=null; this.src='https://placehold.co/600x800/111118/8b5cf6?text=POSTER+08';">
+                    <div class="absolute inset-0 bg-gradient-to-t from-darkbg via-transparent to-transparent"></div>
+                    <div class="absolute inset-0 bg-transparent z-10"></div>
+                    <div class="poster-collapsed-label flex absolute inset-0 items-center justify-center z-20 pointer-events-none"><span class="font-pixel text-2xl sm:text-3xl text-white tracking-widest lg:-rotate-90 whitespace-nowrap bg-darkbg/80 border border-purpley2k/50 px-4 py-1">#08 • DISEÑO 08</span></div>
+                    <div class="poster-expanded-info hidden absolute bottom-0 left-0 right-0 p-5 sm:p-6 z-20 flex-col sm:flex-row sm:items-end justify-between gap-4">
+                        <div><span class="bg-purpley2k text-white font-pixel text-sm px-2.5 py-0.5 tracking-widest">EDICIÓN #08</span><h3 class="font-pixel text-3xl sm:text-4xl text-white mt-1 tracking-wide">PÓSTER ARTÍSTICO #08</h3><p class="text-xs text-gray-300">Impresión en alta definición • Papel propalcote 300g o retablo.</p></div>
+                        <a href="https://wa.me/573106259122?text=Hola%20Darketos!%20Quiero%20pedir%20el%20Poster%20%2308%20(Solo%20L%C3%A1mina%20-%20%249.000)" data-poster-name="Poster #08" target="_blank" class="poster-wa-btn bg-purpley2k hover:bg-purpleglow text-white font-pixel text-xl px-5 py-2.5 tracking-wider text-center whitespace-nowrap transition-all glow-purple">PEDIR PÓSTER #08</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5.8 LIBRETAS PERSONALIZADAS (PORTADA / CONTRAPORTADA / GUARDAS) -->
+    <section id="libretas" class="py-20 bg-darkbg border-t border-purpley2k/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-14">
+                <div class="inline-flex items-center gap-2 bg-purpley2k/10 border border-purpley2k/40 px-3 py-1 mb-3 rounded-full">
+                    <i class="fa-solid fa-book-open text-purpleneon text-sm"></i>
+                    <span class="font-pixel text-base text-purpleneon tracking-widest">TAPA DURA • ANILLADO METÁLICO</span>
+                </div>
+                <h2 class="font-pixel text-5xl sm:text-6xl text-white tracking-widest mb-2">LIBRETAS PERSONALIZADAS</h2>
+                <p class="text-gray-400 text-lg max-w-2xl mx-auto">Desliza con las flechas o los indicadores para ver la portada, contraportada y guardas de cada diseño.</p>
+                <div class="w-24 h-1 bg-gradient-to-r from-transparent via-purpley2k to-transparent mx-auto mt-4"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+                <!-- LIBRETA PERSONALIZADA #01 -->
+                <div class="bg-darkcard border border-purpley2k/30 p-4 rounded-sm flex flex-col justify-between hover:border-purpleneon transition-all glow-card">
+                    <div>
+                        <div class="relative aspect-[4/3] bg-[#0b0b12] border border-purpley2k/30 rounded-sm overflow-hidden group">
+                            <div id="lib1-badge" class="absolute top-3 left-3 z-20 bg-purpley2k text-white font-pixel text-sm sm:text-base px-3 py-0.5 tracking-wider shadow-md">
+                                DISEÑO #01 • PORTADA
+                            </div>
+                            <div id="lib1-counter" class="absolute top-3 right-3 z-20 bg-darkbg/90 border border-purpley2k/50 text-gray-200 font-pixel text-sm sm:text-base px-2.5 py-0.5">
+                                1 / 3
+                            </div>
+                            <img id="lib1-img" src="libreta1_portada.png" alt="Libreta 01" class="w-full h-full object-cover pointer-events-none animate-slide" draggable="false" onerror="this.onerror=null; this.src='https://placehold.co/600x450/0b0b12/a855f7?text=LIBRETA+01+-+PORTADA';">
+                            <div class="absolute inset-0 bg-transparent z-10"></div>
+                            <button type="button" onclick="moveLib('lib1', -1)" aria-label="Anterior" class="absolute left-2 top-1/2 -translate-y-1/2 z-30 w-9 h-9 bg-darkbg/90 hover:bg-purpley2k text-white border border-purpley2k/60 rounded-sm flex items-center justify-center transition-all">
+                                <i class="fa-solid fa-chevron-left text-base"></i>
+                            </button>
+                            <button type="button" onclick="moveLib('lib1', 1)" aria-label="Siguiente" class="absolute right-2 top-1/2 -translate-y-1/2 z-30 w-9 h-9 bg-darkbg/90 hover:bg-purpley2k text-white border border-purpley2k/60 rounded-sm flex items-center justify-center transition-all">
+                                <i class="fa-solid fa-chevron-right text-base"></i>
+                            </button>
+                        </div>
+
+                        <div id="lib1-dots" class="flex justify-center items-center gap-2 mt-4 mb-5">
+                            <button type="button" onclick="goToLib('lib1', 0)" class="h-2 w-6 rounded-full bg-purpleneon transition-all duration-300"></button>
+                            <button type="button" onclick="goToLib('lib1', 1)" class="h-2 w-2 rounded-full bg-purpley2k/40 hover:bg-purpley2k transition-all duration-300"></button>
+                            <button type="button" onclick="goToLib('lib1', 2)" class="h-2 w-2 rounded-full bg-purpley2k/40 hover:bg-purpley2k transition-all duration-300"></button>
+                        </div>
+
+                        <div class="text-center px-2">
+                            <h4 class="font-pixel text-3xl text-white tracking-wider mb-1">LIBRETA PERSONALIZADA #01</h4>
+                            <p class="text-xs text-gray-400 mb-5">Disponible en Pequeña ($20.000), Mediana A5 ($28.000) o Grande Carta ($34.000)+5.000 con stickers.</p>
+                        </div>
+                    </div>
+
+                    <a href="https://wa.me/573106259122?text=Hola%20Darketos!%20Quiero%20pedir%20la%20Libreta%20Personalizada%20%2301" target="_blank" class="w-full bg-purpley2k/20 hover:bg-purpley2k text-white font-pixel text-2xl py-2 text-center transition-all border border-purpley2k/40 rounded-sm">
+                        PEDIR DISEÑO #01
+                    </a>
+                </div>
+
+                <!-- LIBRETA PERSONALIZADA #02 -->
+                <div class="bg-darkcard border border-purpley2k/30 p-4 rounded-sm flex flex-col justify-between hover:border-purpleneon transition-all glow-card">
+                    <div>
+                        <div class="relative aspect-[4/3] bg-[#0b0b12] border border-purpley2k/30 rounded-sm overflow-hidden group">
+                            <div id="lib2-badge" class="absolute top-3 left-3 z-20 bg-darkbg/90 border border-purpley2k/50 text-purpleneon font-pixel text-sm sm:text-base px-3 py-0.5 tracking-wider shadow-md">
+                                DISEÑO #02 • PORTADA
+                            </div>
+                            <div id="lib2-counter" class="absolute top-3 right-3 z-20 bg-darkbg/90 border border-purpley2k/50 text-gray-200 font-pixel text-sm sm:text-base px-2.5 py-0.5">
+                                1 / 3
+                            </div>
+                            <img id="lib2-img" src="libreta2_portada.png" alt="Libreta 02" class="w-full h-full object-cover pointer-events-none animate-slide" draggable="false" onerror="this.onerror=null; this.src='https://placehold.co/600x450/0b0b12/a855f7?text=LIBRETA+02+-+PORTADA';">
+                            <div class="absolute inset-0 bg-transparent z-10"></div>
+                            <button type="button" onclick="moveLib('lib2', -1)" aria-label="Anterior" class="absolute left-2 top-1/2 -translate-y-1/2 z-30 w-9 h-9 bg-darkbg/90 hover:bg-purpley2k text-white border border-purpley2k/60 rounded-sm flex items-center justify-center transition-all">
+                                <i class="fa-solid fa-chevron-left text-base"></i>
+                            </button>
+                            <button type="button" onclick="moveLib('lib2', 1)" aria-label="Siguiente" class="absolute right-2 top-1/2 -translate-y-1/2 z-30 w-9 h-9 bg-darkbg/90 hover:bg-purpley2k text-white border border-purpley2k/60 rounded-sm flex items-center justify-center transition-all">
+                                <i class="fa-solid fa-chevron-right text-base"></i>
+                            </button>
+                        </div>
+
+                        <div id="lib2-dots" class="flex justify-center items-center gap-2 mt-4 mb-5">
+                            <button type="button" onclick="goToLib('lib2', 0)" class="h-2 w-6 rounded-full bg-purpleneon transition-all duration-300"></button>
+                            <button type="button" onclick="goToLib('lib2', 1)" class="h-2 w-2 rounded-full bg-purpley2k/40 hover:bg-purpley2k transition-all duration-300"></button>
+                            <button type="button" onclick="goToLib('lib2', 2)" class="h-2 w-2 rounded-full bg-purpley2k/40 hover:bg-purpley2k transition-all duration-300"></button>
+                        </div>
+
+                        <div class="text-center px-2">
+                            <h4 class="font-pixel text-3xl text-white tracking-wider mb-1">LIBRETA PERSONALIZADA #02</h4>
+                            <p class="text-xs text-gray-400 mb-5">Disponible en Pequeña ($20.000), Mediana A5 ($28.000) o Grande Carta ($34.000)+5.000 con stickers.</p>
+                        </div>
+                    </div>
+
+                    <a href="https://wa.me/573106259122?text=Hola%20Darketos!%20Quiero%20pedir%20la%20Libreta%20Personalizada%20%2302" target="_blank" class="w-full bg-purpley2k/20 hover:bg-purpley2k text-white font-pixel text-2xl py-2 text-center transition-all border border-purpley2k/40 rounded-sm">
+                        PEDIR DISEÑO #02
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. MUESTRAS DE PRODUCTOS (TARJETAS, PÓSTERS) -->
+    <section id="productos" class="py-20 bg-darkcard/60 border-t border-purpley2k/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-pixel text-5xl sm:text-6xl text-white tracking-widest mb-2">MUESTRAS DE PRODUCTOS</h2>
+                <p class="text-purpleneon font-pixel text-2xl">MIRA ALGUNOS DE NUESTROS TRABAJOS ENTREGADOS</p>
+                <div class="w-24 h-1 bg-gradient-to-r from-transparent via-purpley2k to-transparent mx-auto mt-4"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 max-w-4xl mx-auto gap-8">
+                <div class="bg-darkbg border border-purpley2k/30 rounded-sm overflow-hidden group hover:border-purpleneon transition-all">
+                    <div class="relative aspect-video bg-black/60 overflow-hidden">
+                        <img src="muestra_tarjetas.jpg" alt="Muestra de Tarjetas de Presentacion" class="w-full h-full object-cover pointer-events-none group-hover:scale-105 transition-transform duration-500" draggable="false" onerror="this.onerror=null; this.src='https://placehold.co/600x400/111118/8b5cf6?text=TARJETAS+x250';">
+                        <div class="absolute inset-0 bg-transparent z-10"></div>
+                    </div>
+                    <div class="p-5 text-center">
+                        <h4 class="font-pixel text-3xl text-white mb-1">TARJETAS x250 UNIDADES</h4>
+                        <p class="text-xs text-gray-400 mb-4">Impresión doble cara en alta calidad + corte limpio.</p>
+                        <a href="https://wa.me/573106259122?text=Quiero%20cotizar%20tarjetas%20de%20presentacion" target="_blank" class="bg-purpley2k/20 hover:bg-purpley2k text-white font-pixel text-xl px-6 py-1.5 inline-block transition-all border border-purpley2k/40">COTIZAR PACK</a>
+                    </div>
+                </div>
+
+                <div class="bg-darkbg border border-purpley2k/30 rounded-sm overflow-hidden group hover:border-purpleneon transition-all">
+                    <div class="relative aspect-video bg-black/60 overflow-hidden">
+                        <img src="muestra_posters.jpg" alt="Muestra de Posters y Retablos" class="w-full h-full object-cover pointer-events-none group-hover:scale-105 transition-transform duration-500" draggable="false" onerror="this.onerror=null; this.src='https://placehold.co/600x400/111118/8b5cf6?text=POSTERS+Y+RETABLOS';">
+                        <div class="absolute inset-0 bg-transparent z-10"></div>
+                    </div>
+                    <div class="p-5 text-center">
+                        <h4 class="font-pixel text-3xl text-white mb-1">PÓSTERS Y RETABLOS</h4>
+                        <p class="text-xs text-gray-400 mb-4">Retablos de madera listos para colgar en tu habitación.</p>
+                        <a href="https://wa.me/573106259122?text=Quiero%20cotizar%20posters%20o%20retablos" target="_blank" class="bg-purpley2k/20 hover:bg-purpley2k text-white font-pixel text-xl px-6 py-1.5 inline-block transition-all border border-purpley2k/40">PEDIR PÓSTER</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6.5 SECCIÓN DE CLIENTES / PRUEBAS DE VENTAS REALES (6 CAPTURAS VERTICALES) -->
+    <section id="clientes" class="py-20 bg-darkbg border-t border-purpley2k/30 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-14">
+                <div class="inline-flex items-center gap-2 bg-purpley2k/10 border border-purpley2k/40 px-3 py-1 mb-3 rounded-full">
+                    <i class="fa-solid fa-shield-halved text-purpleneon text-sm"></i>
+                    <span class="font-pixel text-base text-purpleneon tracking-widest">COMPRAS VERIFICADAS • ENTREGAS REALES</span>
+                </div>
+                <h2 class="font-pixel text-5xl sm:text-6xl text-white tracking-widest mb-2">CLIENTES FELICES</h2>
+                <p class="text-gray-400 text-lg max-w-2xl mx-auto">Toca cualquier captura para ampliarla y leer los chats reales de nuestros pedidos entregados.</p>
+                <div class="w-24 h-1 bg-gradient-to-r from-transparent via-purpley2k to-transparent mx-auto mt-4"></div>
+            </div>
+
+            <!-- Grid de 6 Capturas Verticales (2 en móvil, 3 en tablet, 6 en PC) -->
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4 sm:gap-5">
+                <!-- Captura 1 -->
+                <button type="button" onclick="openChatModal('cliente_1.jpg', 'Pedido Entregado #01')"
+                        class="bg-darkcard border border-purpley2k/30 hover:border-purpleneon p-2 rounded-sm transition-all duration-300 group glow-card text-left flex flex-col">
+                    <div class="relative aspect-[9/16] w-full bg-[#0b0b12] rounded-sm overflow-hidden border border-purpley2k/20">
+                        <img src="cliente_1.jpg" alt="Chat de cliente 1" class="w-full h-full object-contain pointer-events-none group-hover:scale-105 transition-transform duration-300" draggable="false"
+                             onerror="this.onerror=null; this.src='https://placehold.co/360x640/111118/a855f7?text=CLIENTE+1';">
+                        <span class="absolute top-2 left-2 bg-purpley2k text-white font-pixel text-xs px-2 py-0.5 rounded-sm">#01</span>
+                    </div>
+                    <p class="font-pixel text-lg text-center text-gray-300 group-hover:text-purpleneon mt-2 tracking-wider">VER CHAT</p>
+                </button>
+
+                <!-- Captura 2 -->
+                <button type="button" onclick="openChatModal('cliente_2.jpg', 'Pedido Entregado #02')"
+                        class="bg-darkcard border border-purpley2k/30 hover:border-purpleneon p-2 rounded-sm transition-all duration-300 group glow-card text-left flex flex-col">
+                    <div class="relative aspect-[9/16] w-full bg-[#0b0b12] rounded-sm overflow-hidden border border-purpley2k/20">
+                        <img src="cliente_2.jpg" alt="Chat de cliente 2" class="w-full h-full object-contain pointer-events-none group-hover:scale-105 transition-transform duration-300" draggable="false"
+                             onerror="this.onerror=null; this.src='https://placehold.co/360x640/111118/a855f7?text=CLIENTE+2';">
+                        <span class="absolute top-2 left-2 bg-purpley2k text-white font-pixel text-xs px-2 py-0.5 rounded-sm">#02</span>
+                    </div>
+                    <p class="font-pixel text-lg text-center text-gray-300 group-hover:text-purpleneon mt-2 tracking-wider">VER CHAT</p>
+                </button>
+
+                <!-- Captura 3 -->
+                <button type="button" onclick="openChatModal('cliente_3.jpg', 'Pedido Entregado #03')"
+                        class="bg-darkcard border border-purpley2k/30 hover:border-purpleneon p-2 rounded-sm transition-all duration-300 group glow-card text-left flex flex-col">
+                    <div class="relative aspect-[9/16] w-full bg-[#0b0b12] rounded-sm overflow-hidden border border-purpley2k/20">
+                        <img src="cliente_3.jpg" alt="Chat de cliente 3" class="w-full h-full object-contain pointer-events-none group-hover:scale-105 transition-transform duration-300" draggable="false"
+                             onerror="this.onerror=null; this.src='https://placehold.co/360x640/111118/a855f7?text=CLIENTE+3';">
+                        <span class="absolute top-2 left-2 bg-purpley2k text-white font-pixel text-xs px-2 py-0.5 rounded-sm">#03</span>
+                    </div>
+                    <p class="font-pixel text-lg text-center text-gray-300 group-hover:text-purpleneon mt-2 tracking-wider">VER CHAT</p>
+                </button>
+
+                <!-- Captura 4 -->
+                <button type="button" onclick="openChatModal('cliente_4.jpg', 'Pedido Entregado #04')"
+                        class="bg-darkcard border border-purpley2k/30 hover:border-purpleneon p-2 rounded-sm transition-all duration-300 group glow-card text-left flex flex-col">
+                    <div class="relative aspect-[9/16] w-full bg-[#0b0b12] rounded-sm overflow-hidden border border-purpley2k/20">
+                        <img src="cliente_4.jpg" alt="Chat de cliente 4" class="w-full h-full object-contain pointer-events-none group-hover:scale-105 transition-transform duration-300" draggable="false"
+                             onerror="this.onerror=null; this.src='https://placehold.co/360x640/111118/a855f7?text=CLIENTE+4';">
+                        <span class="absolute top-2 left-2 bg-purpley2k text-white font-pixel text-xs px-2 py-0.5 rounded-sm">#04</span>
+                    </div>
+                    <p class="font-pixel text-lg text-center text-gray-300 group-hover:text-purpleneon mt-2 tracking-wider">VER CHAT</p>
+                </button>
+
+                <!-- Captura 5 -->
+                <button type="button" onclick="openChatModal('cliente_5.jpg', 'Pedido Entregado #05')"
+                        class="bg-darkcard border border-purpley2k/30 hover:border-purpleneon p-2 rounded-sm transition-all duration-300 group glow-card text-left flex flex-col">
+                    <div class="relative aspect-[9/16] w-full bg-[#0b0b12] rounded-sm overflow-hidden border border-purpley2k/20">
+                        <img src="cliente_5.jpg" alt="Chat de cliente 5" class="w-full h-full object-contain pointer-events-none group-hover:scale-105 transition-transform duration-300" draggable="false"
+                             onerror="this.onerror=null; this.src='https://placehold.co/360x640/111118/a855f7?text=CLIENTE+5';">
+                        <span class="absolute top-2 left-2 bg-purpley2k text-white font-pixel text-xs px-2 py-0.5 rounded-sm">#05</span>
+                    </div>
+                    <p class="font-pixel text-lg text-center text-gray-300 group-hover:text-purpleneon mt-2 tracking-wider">VER CHAT</p>
+                </button>
+
+                <!-- Captura 6 -->
+                <button type="button" onclick="openChatModal('cliente_6.jpg', 'Pedido Entregado #06')"
+                        class="bg-darkcard border border-purpley2k/30 hover:border-purpleneon p-2 rounded-sm transition-all duration-300 group glow-card text-left flex flex-col">
+                    <div class="relative aspect-[9/16] w-full bg-[#0b0b12] rounded-sm overflow-hidden border border-purpley2k/20">
+                        <img src="cliente_6.jpg" alt="Chat de cliente 6" class="w-full h-full object-contain pointer-events-none group-hover:scale-105 transition-transform duration-300" draggable="false"
+                             onerror="this.onerror=null; this.src='https://placehold.co/360x640/111118/a855f7?text=CLIENTE+6';">
+                        <span class="absolute top-2 left-2 bg-purpley2k text-white font-pixel text-xs px-2 py-0.5 rounded-sm">#06</span>
+                    </div>
+                    <p class="font-pixel text-lg text-center text-gray-300 group-hover:text-purpleneon mt-2 tracking-wider">VER CHAT</p>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- MODAL LIGHTBOX PARA VER LOS CHATS EN GRANDE -->
+    <div id="chat-modal" class="hidden fixed inset-0 z-[100] bg-black/90 backdrop-blur-sm items-center justify-center p-4" onclick="closeChatModal()">
+        <div class="relative max-w-md w-full bg-darkcard border border-purpleneon/70 rounded-sm p-3 glow-purple-lg" onclick="event.stopPropagation()">
+            <div class="flex items-center justify-between border-b border-purpley2k/30 pb-2 mb-3">
+                <span id="chat-modal-title" class="font-pixel text-2xl text-purpleneon tracking-wider">PEDIDO ENTREGADO</span>
+                <button type="button" onclick="closeChatModal()" class="text-gray-300 hover:text-white text-2xl px-2">&times;</button>
+            </div>
+            <img id="chat-modal-img" src="" alt="Captura ampliada" class="w-full max-h-[75vh] object-contain mx-auto rounded-sm pointer-events-none" draggable="false">
+        </div>
+    </div>
+
+    <!-- 7. CONTACTO, ENCARGOS Y REDES SOCIALES -->
+    <section id="contacto" class="py-20 bg-darkbg border-t border-purpley2k/30 relative">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="font-pixel text-5xl sm:text-6xl text-white tracking-widest mb-4">¿LISTO PARA ENCARGAR?</h2>
+            <p class="text-gray-300 text-lg mb-8 max-w-xl mx-auto font-sans">Realizamos todos los pedidos de forma rápida y directa por WhatsApp. Envíanos tu diseño o la idea que quieras plasmar.</p>
+            <div class="flex justify-center mb-12">
+                <a href="https://wa.me/573106259122?text=Hola%20Darketos!%20Quiero%20hacer%20un%20pedido" target="_blank" class="bg-green-600 hover:bg-green-500 text-white font-pixel text-2xl sm:text-3xl px-8 py-4 flex items-center gap-3 transition-all glow-purple hover:scale-105 rounded-sm"><i class="fa-brands fa-whatsapp text-4xl"></i> <span>WhatsApp: +57 310 6259122</span></a>
+            </div>
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-6 sm:gap-10 border-t border-purpley2k/20 pt-8">
+                <a href="https://www.instagram.com/dark3t0s_pr3miumm" target="_blank" class="text-gray-300 hover:text-purpleneon text-2xl transition-colors flex items-center gap-2"><i class="fa-brands fa-instagram text-purpley2k"></i><span class="font-pixel tracking-wider">dark3t0s_pr3miumm</span></a>
+                <a href="https://www.facebook.com/search/top?q=Darketoz%20Premiun" target="_blank" class="text-gray-300 hover:text-purpleneon text-2xl transition-colors flex items-center gap-2"><i class="fa-brands fa-facebook text-purpley2k"></i><span class="font-pixel tracking-wider">Darketoz Premiun</span></a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-6 bg-darkcard text-center text-gray-500 border-t border-purpley2k/10 text-xs">
+        <p>&copy; 2026 DARKETOS DESIGNS. Todos los derechos reservados. Estilo Y2K / Alternativo.</p>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script>
+        // 0. Menú móvil
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            if (menu) menu.classList.toggle('hidden');
+        }
+        function closeMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            if (menu) menu.classList.add('hidden');
+        }
+
+        // 1. Carrusel 12 páginas (General)
+        const calendarSlides = [
+            { badge: "PORTADA OFICIAL", title: "PORTADA DE COLECCIÓN", desc: "Portada principal impresa en papel de alto gramaje con acabado profesional y anillado superior listo para colgar.", src: "cal12_portada.jpg", fallback: "https://placehold.co/600x450/111118/a855f7?text=PORTADA+CALENDARIO+12+PAGS", shortLabel: "PORT" },
+            { badge: "MES 01 • ENERO", title: "ENERO - PÓSTER #01", desc: "Diseño exclusivo de Enero con almanaque completo y arte en alta resolución recortable.", src: "cal12_enero.jpg", fallback: "https://placehold.co/600x450/111118/a855f7?text=01+ENERO", shortLabel: "ENE" },
+            { badge: "MES 02 • FEBRERO", title: "FEBRERO - PÓSTER #02", desc: "Diseño exclusivo de Febrero con estética Y2K / Alternativa listo para decorar tu espacio.", src: "cal12_febrero.jpg", fallback: "https://placehold.co/600x450/111118/a855f7?text=02+FEBRERO", shortLabel: "FEB" },
+            { badge: "MES 03 • MARZO", title: "MARZO - PÓSTER #03", desc: "Diseño exclusivo de Marzo con impresión full color y colores vibrantes.", src: "cal12_marzo.jpg", fallback: "https://placehold.co/600x450/111118/a855f7?text=03+MARZO", shortLabel: "MAR" },
+            { badge: "MES 04 • ABRIL", title: "ABRIL - PÓSTER #04", desc: "Diseño exclusivo de Abril. Cada hoja funciona como pieza individual de colección.", src: "cal12_abril.jpg", fallback: "https://placehold.co/600x450/111118/a855f7?text=04+ABRIL", shortLabel: "ABR" },
+            { badge: "MES 05 • MAYO", title: "MAYO - PÓSTER #05", desc: "Diseño exclusivo de Mayo con calendario mensual detallado.", src: "cal12_mayo.jpg", fallback: "https://placehold.co/600x450/111118/a855f7?text=05+MAYO", shortLabel: "MAY" },
+            { badge: "MES 06 • JUNIO", title: "JUNIO - PÓSTER #06", desc: "Diseño exclusivo de Junio con acabado de colección Darketos.", src: "cal12_junio.jpg", fallback: "https://placehold.co/600x450/111118/a855f7?text=06+JUNIO", shortLabel: "JUN" },
+            { badge: "MES 07 • JULIO", title: "JULIO - PÓSTER #07", desc: "Diseño exclusivo de Julio pensado para amantes de la música y arte alternativo.", src: "cal12_julio.jpg", fallback: "https://placehold.co/600x450/111118/a855f7?text=07+JULIO", shortLabel: "JUL" },
+            { badge: "MES 08 • AGOSTO", title: "AGOSTO - PÓSTER #08", desc: "Diseño exclusivo de Agosto en formato horizontal coleccionable.", src: "cal12_agosto.jpg", fallback: "https://placehold.co/600x450/111118/a855f7?text=08+AGOSTO", shortLabel: "AGO" },
+            { badge: "MES 09 • SEPTIEMBRE", title: "SEPTIEMBRE - PÓSTER #09", desc: "Diseño exclusivo de Septiembre con detalles gráficos únicos.", src: "cal12_septiembre.jpg", fallback: "https://placehold.co/600x450/111118/a855f7?text=09+SEPTIEMBRE", shortLabel: "SEP" },
+            { badge: "MES 10 • OCTUBRE", title: "OCTUBRE - PÓSTER #10", desc: "Diseño exclusivo de Octubre con vibra oscura y alternativa.", src: "cal12_octubre.jpg", fallback: "https://placehold.co/600x450/111118/a855f7?text=10+OCTUBRE", shortLabel: "OCT" },
+            { badge: "MES 11 • NOVIEMBRE", title: "NOVIEMBRE - PÓSTER #11", desc: "Diseño exclusivo de Noviembre con tipografía y composición Darketos.", src: "cal12_noviembre.jpg", fallback: "https://placehold.co/600x450/111118/a855f7?text=11+NOVIEMBRE", shortLabel: "NOV" },
+            { badge: "MES 12 • DICIEMBRE", title: "DICIEMBRE - PÓSTER #12", desc: "Cierre de colección Diciembre. ¡Completa los 13 pósters para tu habitación!", src: "cal12_diciembre.jpg", fallback: "https://placehold.co/600x450/111118/a855f7?text=12+DICIEMBRE", shortLabel: "DIC" }
+        ];
+        let currentSlide = 0, autoPlayInterval = null, isAutoPlaying = true;
+        function renderThumbnails() {
+            const c = document.getElementById('carousel-thumbs'); if (!c) return; c.innerHTML = '';
+            calendarSlides.forEach((s, i) => {
+                const b = document.createElement('button'); b.type = 'button'; b.onclick = () => goToSlide(i);
+                b.className = `px-2.5 py-1 font-pixel text-base border transition-all shrink-0 rounded-sm ${i === currentSlide ? 'bg-purpley2k text-white border-purpleneon scale-105 shadow-md' : 'bg-darkcard text-gray-400 border-purpley2k/30 hover:text-white hover:border-purpley2k'}`;
+                b.textContent = s.shortLabel; c.appendChild(b);
+            });
+        }
+        function updateCarousel() {
+            const s = calendarSlides[currentSlide], img = document.getElementById('carousel-img'); if (!img) return;
+            img.classList.remove('animate-slide'); void img.offsetWidth; img.classList.add('animate-slide');
+            img.onerror = function() { this.onerror = null; this.src = s.fallback; }; img.src = s.src;
+            document.getElementById('carousel-badge').textContent = s.badge;
+            document.getElementById('carousel-counter').textContent = `${currentSlide + 1} / ${calendarSlides.length}`;
+            document.getElementById('carousel-title').textContent = s.title;
+            document.getElementById('carousel-desc').textContent = s.desc;
+            renderThumbnails();
+        }
+        function nextSlide() { currentSlide = (currentSlide + 1) % calendarSlides.length; updateCarousel(); }
+        function prevSlide() { currentSlide = (currentSlide - 1 + calendarSlides.length) % calendarSlides.length; updateCarousel(); }
+        function goToSlide(i) { currentSlide = i; updateCarousel(); }
+        function startAutoPlay() { stopAutoPlay(); autoPlayInterval = setInterval(nextSlide, 4000); }
+        function stopAutoPlay() { if (autoPlayInterval) { clearInterval(autoPlayInterval); autoPlayInterval = null; } }
+        function toggleAutoPlay() {
+            isAutoPlaying = !isAutoPlaying;
+            document.getElementById('autoplay-icon').className = isAutoPlaying ? 'fa-solid fa-pause' : 'fa-solid fa-play';
+            document.getElementById('autoplay-text').textContent = isAutoPlaying ? 'AUTO' : 'PAUSA';
+            if (isAutoPlaying) startAutoPlay(); else stopAutoPlay();
+        }
+
+        // 1.5 Carrusel 12 páginas (Eminem)
+        const eminemSlides = [
+            { badge: "PORTADA EMINEM", title: "PORTADA EMINEM", desc: "Portada exclusiva de Eminem impresa en papel de alto gramaje con acabado profesional y anillado superior listo para colgar.", src: "cal_eminem_portada.jpg", fallback: "https://placehold.co/600x450/111118/a855f7?text=PORTADA+CALENDARIO+EMINEM", shortLabel: "PORT" },
+            { badge: "EMINEM • ENERO", title: "ENERO - EMINEM #01", desc: "Diseño exclusivo de Enero edición Eminem / Slim Shady con almanaque completo.", src: "cal_eminem_enero.jpg", fallback: "https://placehold.co/600x450/111118/a855f7?text=EMINEM+01+ENERO", shortLabel: "ENE" },
+            { badge: "EMINEM • FEBRERO", title: "FEBRERO - EMINEM #02", desc: "Diseño exclusivo de Febrero con estética Y2K / Alternativa de Eminem.", src: "cal_eminem_febrero.jpg", fallback: "https://placehold.co/600x450/111118/a855f7?text=EMINEM+02+FEBRERO", shortLabel: "FEB" },
+            { badge: "EMINEM • MARZO", title: "MARZO - EMINEM #03", desc: "Diseño exclusivo de Marzo con impresión full color y colores vibrantes.", src: "cal_eminem_marzo.jpg", fallback: "https://placehold.co/600x450/111118/a855f7?text=EMINEM+03+MARZO", shortLabel: "MAR" },
+            { badge: "EMINEM • ABRIL", title: "ABRIL - EMINEM #04", desc: "Diseño exclusivo de Abril. Cada hoja funciona como póster individual.", src: "cal_eminem_abril.jpg", fallback: "https://placehold.co/600x450/111118/a855f7?text=EMINEM+04+ABRIL", shortLabel: "ABR" },
+            { badge: "EMINEM • MAYO", title: "MAYO - EMINEM #05", desc: "Diseño exclusivo de Mayo con calendario mensual detallado.", src: "cal_eminem_mayo.jpg", fallback: "https://placehold.co/600x450/111118/a855f7?text=EMINEM+05+MAYO", shortLabel: "MAY" },
+            { badge: "EMINEM • JUNIO", title: "JUNIO - EMINEM #06", desc: "Diseño exclusivo de Junio con acabado de colección Darketos.", src: "cal_eminem_junio.jpg", fallback: "https://placehold.co/600x450/111118/a855f7?text=EMINEM+06+JUNIO", shortLabel: "JUN" },
+            { badge: "EMINEM • JULIO", title: "JULIO - EMINEM #07", desc: "Diseño exclusivo de Julio pensado para fans de Eminem.", src: "cal_eminem_julio.jpg", fallback: "https://placehold.co/600x450/111118/a855f7?text=EMINEM+07+JULIO", shortLabel: "JUL" },
+            { badge: "EMINEM • AGOSTO", title: "AGOSTO - EMINEM #08", desc: "Diseño exclusivo de Agosto en formato horizontal coleccionable.", src: "cal_eminem_agosto.jpg", fallback: "https://placehold.co/600x450/111118/a855f7?text=EMINEM+08+AGOSTO", shortLabel: "AGO" },
+            { badge: "EMINEM • SEPTIEMBRE", title: "SEPTIEMBRE - EMINEM #09", desc: "Diseño exclusivo de Septiembre con detalles gráficos únicos.", src: "cal_eminem_septiembre.jpg", fallback: "https://placehold.co/600x450/111118/a855f7?text=EMINEM+09+SEPTIEMBRE", shortLabel: "SEP" },
+            { badge: "EMINEM • OCTUBRE", title: "OCTUBRE - EMINEM #10", desc: "Diseño exclusivo de Octubre con vibra oscura y alternativa.", src: "cal_eminem_octubre.jpg", fallback: "https://placehold.co/600x450/111118/a855f7?text=EMINEM+10+OCTUBRE", shortLabel: "OCT" },
+            { badge: "EMINEM • NOVIEMBRE", title: "NOVIEMBRE - EMINEM #11", desc: "Diseño exclusivo de Noviembre con tipografía y composición Darketos.", src: "cal_eminem_noviembre.jpg", fallback: "https://placehold.co/600x450/111118/a855f7?text=EMINEM+11+NOVIEMBRE", shortLabel: "NOV" },
+            { badge: "EMINEM • DICIEMBRE", title: "DICIEMBRE - EMINEM #12", desc: "Cierre de colección Diciembre. ¡Completa los 13 pósters de Eminem!", src: "cal_eminem_diciembre.jpg", fallback: "https://placehold.co/600x450/111118/a855f7?text=EMINEM+12+DICIEMBRE", shortLabel: "DIC" }
+        ];
+        let currentEminemSlide = 0, eminemAutoPlayInterval = null, isEminemAutoPlaying = true;
+        function renderEminemThumbnails() {
+            const c = document.getElementById('eminem-carousel-thumbs'); if (!c) return; c.innerHTML = '';
+            eminemSlides.forEach((s, i) => {
+                const b = document.createElement('button'); b.type = 'button'; b.onclick = () => goToEminemSlide(i);
+                b.className = `px-2.5 py-1 font-pixel text-base border transition-all shrink-0 rounded-sm ${i === currentEminemSlide ? 'bg-purpley2k text-white border-purpleneon scale-105 shadow-md' : 'bg-darkbg text-gray-400 border-purpley2k/30 hover:text-white hover:border-purpley2k'}`;
+                b.textContent = s.shortLabel; c.appendChild(b);
+            });
+        }
+        function updateEminemCarousel() {
+            const s = eminemSlides[currentEminemSlide], img = document.getElementById('eminem-carousel-img'); if (!img) return;
+            img.classList.remove('animate-slide'); void img.offsetWidth; img.classList.add('animate-slide');
+            img.onerror = function() { this.onerror = null; this.src = s.fallback; }; img.src = s.src;
+            document.getElementById('eminem-carousel-badge').textContent = s.badge;
+            document.getElementById('eminem-carousel-counter').textContent = `${currentEminemSlide + 1} / ${eminemSlides.length}`;
+            document.getElementById('eminem-carousel-title').textContent = s.title;
+            document.getElementById('eminem-carousel-desc').textContent = s.desc;
+            renderEminemThumbnails();
+        }
+        function nextEminemSlide() { currentEminemSlide = (currentEminemSlide + 1) % eminemSlides.length; updateEminemCarousel(); }
+        function prevEminemSlide() { currentEminemSlide = (currentEminemSlide - 1 + eminemSlides.length) % eminemSlides.length; updateEminemCarousel(); }
+        function goToEminemSlide(i) { currentEminemSlide = i; updateEminemCarousel(); }
+        function startEminemAutoPlay() { stopEminemAutoPlay(); eminemAutoPlayInterval = setInterval(nextEminemSlide, 4000); }
+        function stopEminemAutoPlay() { if (eminemAutoPlayInterval) { clearInterval(eminemAutoPlayInterval); eminemAutoPlayInterval = null; } }
+        function toggleEminemAutoPlay() {
+            isEminemAutoPlaying = !isEminemAutoPlaying;
+            document.getElementById('eminem-autoplay-icon').className = isEminemAutoPlaying ? 'fa-solid fa-pause' : 'fa-solid fa-play';
+            document.getElementById('eminem-autoplay-text').textContent = isEminemAutoPlaying ? 'AUTO' : 'PAUSA';
+            if (isEminemAutoPlaying) startEminemAutoPlay(); else stopEminemAutoPlay();
+        }
+
+        // 2. Carruseles independientes de Libretas (#01 y #02)
+        const libretasData = {
+            lib1: {
+                index: 0,
+                prefix: "DISEÑO #01",
+                slides: [
+                    { label: "PORTADA", src: "libreta1_portada.png", fallback: "https://placehold.co/600x450/0b0b12/a855f7?text=LIBRETA+01+-+PORTADA" },
+                    { label: "CONTRAPORTADA", src: "libreta1_contraportada.png", fallback: "https://placehold.co/600x450/0b0b12/a855f7?text=LIBRETA+01+-+CONTRAPORTADA" },
+                    { label: "GUARDAS", src: "libreta1_guardas.png", fallback: "https://placehold.co/600x450/0b0b12/a855f7?text=LIBRETA+01+-+GUARDAS" }
+                ]
+            },
+            lib2: {
+                index: 0,
+                prefix: "DISEÑO #02",
+                slides: [
+                    { label: "PORTADA", src: "libreta2_portada.png", fallback: "https://placehold.co/600x450/0b0b12/a855f7?text=LIBRETA+02+-+PORTADA" },
+                    { label: "CONTRAPORTADA", src: "libreta2_contraportada.png", fallback: "https://placehold.co/600x450/0b0b12/a855f7?text=LIBRETA+02+-+CONTRAPORTADA" },
+                    { label: "GUARDAS", src: "libreta2_guardas.png", fallback: "https://placehold.co/600x450/0b0b12/a855f7?text=LIBRETA+02+-+GUARDAS" }
+                ]
+            }
+        };
+
+        function updateLib(id) {
+            const data = libretasData[id];
+            if (!data) return;
+            const slide = data.slides[data.index];
+            const imgEl = document.getElementById(`${id}-img`);
+            const badgeEl = document.getElementById(`${id}-badge`);
+            const counterEl = document.getElementById(`${id}-counter`);
+            const dots = document.querySelectorAll(`#${id}-dots button`);
+            if (!imgEl) return;
+
+            imgEl.classList.remove("animate-slide");
+            void imgEl.offsetWidth;
+            imgEl.classList.add("animate-slide");
+
+            imgEl.onerror = function() {
+                this.onerror = null;
+                this.src = slide.fallback;
+            };
+            imgEl.src = slide.src;
+
+            if (badgeEl) badgeEl.textContent = `${data.prefix} • ${slide.label}`;
+            if (counterEl) counterEl.textContent = `${data.index + 1} / ${data.slides.length}`;
+
+            dots.forEach((dot, i) => {
+                dot.className = i === data.index
+                    ? "h-2 w-6 rounded-full bg-purpleneon transition-all duration-300"
+                    : "h-2 w-2 rounded-full bg-purpley2k/40 hover:bg-purpley2k transition-all duration-300";
+            });
+        }
+
+        function moveLib(id, step) {
+            const data = libretasData[id];
+            if (!data) return;
+            data.index = (data.index + step + data.slides.length) % data.slides.length;
+            updateLib(id);
+        }
+
+        function goToLib(id, index) {
+            const data = libretasData[id];
+            if (!data) return;
+            data.index = index;
+            updateLib(id);
+        }
+
+        // Inicializar todos los carruseles al cargar
+        window.addEventListener('DOMContentLoaded', () => {
+            updateCarousel();
+            startAutoPlay();
+            updateEminemCarousel();
+            startEminemAutoPlay();
+            updateLib('lib1');
+            updateLib('lib2');
+            setInterval(() => moveLib('lib1', 1), 4000);
+            setInterval(() => moveLib('lib2', 1), 4500);
+        });
+
+        // 3. Lógica del Acordeón Interactivo de Pósters
+        let selectedPosterFormat = 'Solo Lámina (33x48 cm) - $9.000 COP';
+        function activatePoster(selectedPanel) {
+            document.querySelectorAll('.poster-panel').forEach(panel => {
+                const img = panel.querySelector('img');
+                const collapsedLabel = panel.querySelector('.poster-collapsed-label');
+                const expandedInfo = panel.querySelector('.poster-expanded-info');
+                if (panel === selectedPanel) {
+                    panel.classList.remove('flex-1', 'min-h-[120px]', 'border-purpley2k/30');
+                    panel.classList.add('flex-[3.5]', 'min-h-[380px]', 'border-purpleneon', 'shadow-[0_0_25px_rgba(168,85,247,0.3)]');
+                    img.classList.remove('opacity-90');
+                    collapsedLabel.classList.add('hidden'); collapsedLabel.classList.remove('flex');
+                    expandedInfo.classList.remove('hidden'); expandedInfo.classList.add('flex');
+                } else {
+                    panel.classList.remove('flex-[3.5]', 'min-h-[380px]', 'border-purpleneon', 'shadow-[0_0_25px_rgba(168,85,247,0.3)]');
+                    panel.classList.add('flex-1', 'min-h-[120px]', 'border-purpley2k/30');
+                    img.classList.add('opacity-90');
+                    collapsedLabel.classList.remove('hidden'); collapsedLabel.classList.add('flex');
+                    expandedInfo.classList.add('hidden'); expandedInfo.classList.remove('flex');
+                }
+            });
+        }
+        function setPosterFormat(formatText, btnElement) {
+            selectedPosterFormat = formatText;
+            document.querySelectorAll('.poster-format-btn').forEach(btn => {
+                btn.classList.remove('bg-purpley2k', 'text-white');
+                btn.classList.add('text-gray-300');
+            });
+            btnElement.classList.add('bg-purpley2k', 'text-white');
+            btnElement.classList.remove('text-gray-300');
+            document.querySelectorAll('.poster-wa-btn').forEach(link => {
+                const posterName = link.getAttribute('data-poster-name');
+                const msg = encodeURIComponent(`Hola Darketos! Quiero pedir el ${posterName} en formato: ${selectedPosterFormat}`);
+                link.href = `https://wa.me/573106259122?text=${msg}`;
+            });
+        }
+
+        // 4. Protección Anti-Robo
+        document.addEventListener('contextmenu', e => e.preventDefault());
+        document.addEventListener('keydown', e => {
+            if ((e.ctrlKey || e.metaKey) && ['s','S','u','U','i','I'].includes(e.key)) e.preventDefault();
+        });
+
+        // 5. Modal Lightbox para Capturas de Clientes
+        function openChatModal(src, title) {
+            const modal = document.getElementById('chat-modal');
+            const img = document.getElementById('chat-modal-img');
+            const label = document.getElementById('chat-modal-title');
+            if (!modal || !img) return;
+            img.src = src;
+            if (label) label.textContent = title;
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeChatModal() {
+            const modal = document.getElementById('chat-modal');
+            if (!modal) return;
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+    </script>
+</body>
+</html>
